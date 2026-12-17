@@ -1,0 +1,5 @@
+[
+{"id":"bekasi-flood","title":"Living with Floods","location":"Bekasi, West Java","category":"Disaster Risk","status":"Planned","description":"Investigating flood susceptibility and settlement exposure.","methods":["Sentinel-1","DEM","Spatial overlay"],"cover":"","mapUrl":"","findings":[]},
+{"id":"yogyakarta-landcover","title":"A Changing Landscape","location":"Yogyakarta","category":"Land Cover","status":"Planned","description":"Exploring urban expansion and land cover transitions.","methods":["Landsat","Change detection"],"cover":"","mapUrl":"","findings":[]},
+{"id":"jakarta-heat","title":"The Urban Heat Crisis","location":"Jakarta","category":"Urban Climate","status":"Planned","description":"Examining surface temperature and vegetation patterns.","methods":["Landsat","NDVI","LST"],"cover":"","mapUrl":"","findings":[]}
+]
