@@ -1,1 +1,58 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Earth in Transition — Sarah Afsholnissa</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="style.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="app.js"></script></head><body><header><a class="brand" href="#">◉ EARTH IN TRANSITION</a><nav><a href="#atlas">Atlas</a><a href="#research">Research</a><a href="#about">About</a><a href="studio.html">Studio ↗</a></nav></header><main><section class="hero"><div><small>INDEPENDENT GEOSPATIAL ATLAS / INDONESIA</small><h1>The Earth is changing.<br><em>Let's map it.</em></h1><p>Exploring the relationship between people, landscapes and a changing environment through geospatial science.</p><a class="button" href="#atlas">Explore the atlas ↗</a></div><div class="globe"><svg viewBox="0 0 400 400" aria-label="Decorative contour illustration"><g id="contours" fill="none" stroke="#d6dfc5" stroke-opacity=".55"/></svg><small>CONTOUR STUDY / 001</small></div></section><section class="stats" id="stats"></section><section id="atlas"><small>01 / SPATIAL INDEX</small><h2>Geography tells a story.</h2><p>Explore the locations of planned and published investigations across Indonesia.</p><div class="mapwrap"><div id="map" aria-label="Study locations map"></div><aside id="locations"></aside></div><small>Markers indicate approximate study locations, not analytical results.</small></section><section id="research"><small>02 / FIELD NOTES</small><h2>Selected investigations</h2><p>Research findings are published after analysis and validation.</p><div class="controls"><div id="filters"></div><input id="search" placeholder="Search studies…" aria-label="Search studies"></div><div id="projects" class="projects"></div><article id="detail" hidden></article></section><section id="about"><small>03 / THE RESEARCHER</small><h2>Sarah Afsholnissa</h2><p>Independent portfolio exploring GIS, remote sensing, environmental analytics and spatial data storytelling.</p><div class="tags">GIS · Remote sensing · Spatial analytics · Data storytelling</div></section></main><footer>EARTH IN TRANSITION / INDEPENDENT PORTFOLIO / 2026</footer></body></html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Earth in Transition — Sarah Afsholnissa</title><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><link rel="stylesheet" href="style.css"><script defer src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script><script defer src="app.js"></script><style>
+/* Researcher profile — scoped to #about, leaving the atlas and studies unchanged. */
+#about .researcher-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(280px,.9fr);gap:clamp(28px,6vw,88px);align-items:start;margin-top:22px}
+#about .researcher-story h2{margin:0 0 12px;font-size:clamp(43px,5.5vw,78px);line-height:1.06;letter-spacing:-.03em}
+#about .researcher-role{font-size:15px;letter-spacing:.035em;font-weight:700;margin:0 0 28px;color:#516b5a}
+#about .researcher-statement{font-family:'Playfair Display',Georgia,serif;font-size:clamp(28px,3vw,42px);line-height:1.2;max-width:620px;margin:0 0 20px}
+#about .researcher-story>p:not(.researcher-statement):not(.researcher-role){font-size:16px;max-width:660px;color:#42574a;line-height:1.8}
+#about .researcher-links{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-top:28px}
+#about .researcher-links .researcher-link{padding:12px 18px;border:1px solid #233f34;display:inline-block}
+#about .researcher-links a:focus-visible{outline:2px solid #427fa3;outline-offset:4px}
+#about .researcher-links .researcher-link:hover{background:#e1e6d9}
+#about .researcher-profile{border:1px solid #c8ccbd;background:#faf8ef;align-self:stretch;padding:clamp(20px,3vw,34px)}
+#about .researcher-education small{color:#516b5a}
+#about .researcher-education h3{font-size:clamp(25px,2.7vw,35px);margin:10px 0 5px}
+#about .researcher-education p{margin:0;font-size:14px;color:#647269}
+#about .researcher-row{border-top:1px solid #c8ccbd;margin-top:24px;padding-top:20px}
+#about .researcher-row h3{font-family:inherit;font-size:15px;font-weight:700;line-height:1.4;margin:0 0 10px}
+#about .researcher-row p{font-size:14px;margin:0;color:#42574a;line-height:1.8}
+#about .researcher-skills{display:flex;gap:7px;flex-wrap:wrap}
+#about .researcher-skills span{border:1px solid #c8ccbd;padding:5px 9px;font-size:12px;line-height:1.45}
+@media(max-width:850px){#about .researcher-grid{grid-template-columns:1fr;gap:30px}#about .researcher-profile{align-self:auto}}
+</style></head><body><header><a class="brand" href="#">◉ EARTH IN TRANSITION</a><nav><a href="#atlas">Atlas</a><a href="#research">Research</a><a href="#about">About</a><a href="studio.html">Studio ↗</a></nav></header><main><section class="hero"><div><small>INDEPENDENT GEOSPATIAL ATLAS / INDONESIA</small><h1>The Earth is changing.<br><em>Let's map it.</em></h1><p>Exploring the relationship between people, landscapes and a changing environment through geospatial science.</p><a class="button" href="#atlas">Explore the atlas ↗</a></div><div class="globe"><svg viewBox="0 0 400 400" aria-label="Decorative contour illustration"><g id="contours" fill="none" stroke="#d6dfc5" stroke-opacity=".55"/></svg><small>CONTOUR STUDY / 001</small></div></section><section class="stats" id="stats"></section><section id="atlas"><small>01 / SPATIAL INDEX</small><h2>Geography tells a story.</h2><p>Explore the locations of planned and published investigations across Indonesia.</p><div class="mapwrap"><div id="map" aria-label="Study locations map"></div><aside id="locations"></aside></div><small>Markers indicate approximate study locations, not analytical results.</small></section><section id="research"><small>02 / FIELD NOTES</small><h2>Selected investigations</h2><p>Research findings are published after analysis and validation.</p><div class="controls"><div id="filters"></div><input id="search" placeholder="Search studies…" aria-label="Search studies"></div><div id="projects" class="projects"></div><article id="detail" hidden></article></section><section id="about" aria-labelledby="researcher-name">
+  <small>03 / THE RESEARCHER</small>
+  <div class="researcher-grid">
+    <div class="researcher-story">
+      <h2 id="researcher-name">Sarah Afsholnissa</h2>
+      <p class="researcher-role">Geospatial Research &amp; Environmental Analytics</p>
+      <p class="researcher-statement">Turning spatial data into meaningful environmental insights.</p>
+      <p>I'm an alumna of Institut Teknologi Bandung (ITB) with a professional background in product analytics, project management, and sustainable development. I'm interested in how geospatial science can help us understand environmental change and make better-informed decisions.</p>
+      <p>Through Earth in Transition, I combine satellite observations, spatial modeling, and data storytelling to investigate disaster risk, climate resilience, and changing landscapes across Indonesia. I focus on connecting analytical evidence with practical questions, while making methods and limitations transparent.</p>
+      <div class="researcher-links">
+        <a class="button" href="#research">Explore my research ↗</a>
+        <a class="researcher-link" href="https://github.com/sarahafshol" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      </div>
+    </div>
+    <div class="researcher-profile">
+      <div class="researcher-education">
+        <small>EDUCATION</small>
+        <h3>Institut Teknologi Bandung</h3>
+        <p>ITB alumna · Indonesia</p>
+      </div>
+      <div class="researcher-row">
+        <h3>Research interests</h3>
+        <p>Disaster risk · Climate resilience · Land-use change · Sustainable landscapes</p>
+      </div>
+      <div class="researcher-row">
+        <h3>Technical toolkit</h3>
+        <div class="researcher-skills">
+          <span>GIS</span><span>Remote sensing</span><span>Google Earth Engine</span><span>JavaScript</span><span>Spatial modeling</span><span>Data visualization</span>
+        </div>
+      </div>
+      <div class="researcher-row">
+        <h3>Professional strengths</h3>
+        <p>Data analytics · Project management · Knowledge management · Data storytelling</p>
+      </div>
+    </div>
+  </div>
+</section></main><footer>EARTH IN TRANSITION / INDEPENDENT PORTFOLIO / 2026</footer></body></html>
