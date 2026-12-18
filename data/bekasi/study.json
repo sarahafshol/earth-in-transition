@@ -1,0 +1,110 @@
+{
+  "eyebrow": "DISASTER RISK / WEST JAVA / 2025 EVENT",
+  "title": "Living with Floods",
+  "subtitle": "A more focused approach to flood susceptibility in Bekasi.",
+  "status": "Independent research · 2026",
+  "intro": "In early March 2025, intense rainfall led to flooding across Bekasi City and Regency. This research uses Sentinel-1 radar observations and an exploratory multi-factor susceptibility model to ask whether spatial priorities can be narrowed without discarding most of the detected flood signal.",
+  "hero": "assets/bekasi/robust-plate.webp",
+  "metrics": [
+    {
+      "value": "27.57%",
+      "label": "less selected area",
+      "note": "274.59 km² reduction on the common observed domain"
+    },
+    {
+      "value": "90.63%",
+      "label": "baseline flood capture retained",
+      "note": "87.16% of the SAR proxy captured by the robust core"
+    },
+    {
+      "value": "0.686",
+      "label": "ROC AUC",
+      "note": "Proxy-based discrimination, not independent accuracy"
+    }
+  ],
+  "layers": "data/bekasi/layers.json",
+  "comparison": {
+    "title": "Less area. More focus.",
+    "intro": "Compare the baseline high/very-high classes, the Youden-J threshold, and the intersection of six unique sensitivity configurations. All statistics use the same valid evaluation domain.",
+    "rows": [
+      {
+        "name": "Baseline",
+        "area": 77.11,
+        "capture": 96.17,
+        "km2": 996.09,
+        "balanced": 59.71
+      },
+      {
+        "name": "Youden threshold 0.72",
+        "area": 52.48,
+        "capture": 83.3,
+        "km2": 677.94,
+        "balanced": 65.7
+      },
+      {
+        "name": "Robust core",
+        "area": 55.85,
+        "capture": 87.16,
+        "km2": 721.5,
+        "balanced": 65.95
+      }
+    ],
+    "note": "Area share and flood capture have different denominators: valid observed evaluation area and detected proxy inundation area, respectively. The robust core retains 90.63% of the baseline-captured proxy area (20.93 of 23.09 km²). It does not reduce the physical hazard."
+  },
+  "sections": [
+    {
+      "title": "01 / Observing the event",
+      "body": "Sentinel-1A VH, ascending relative orbit 98, pre-event 28 February and post-event 12 March 2025. Radar backscatter was smoothed in linear power using a 30 m focal mean; change ≤ −3 dB and post-event VH ≤ −18 dB, excluding permanent water, slopes above 5° and small connected patches. Five change thresholds from −2 to −4 dB were tested at the 10 m analysis grid. The post-event acquisition is eight days after 4 March, so detection represents potential residual inundation, not the peak event extent. Native-grid quality check confirmed 33.0724 km² of potential residual inundation across the study area. This is different from the 24.009 km² proxy inundation area restricted to the common model evaluation domain."
+    },
+    {
+      "title": "02 / Modeling susceptibility",
+      "body": "Weighted index at 90 m: height above nearest drainage (30%), distance to rivers (25%), slope (15%), land cover (15%), elevation (10%) and long-term rainfall (5%). Elevation and rainfall were highly correlated (r = 0.919); rainfall received a lower weight. Four weight sets and three score-standardization sets were tested, yielding six unique configurations. The robust core is the intersection of their high and very-high classes. This is a relative index, not flood probability."
+    },
+    {
+      "title": "03 / Testing the spatial priorities",
+      "body": "Within the common evaluation domain, potential inundation was aggregated from the SAR analysis grid and compared with the continuous index. Approximate AUC was 0.686, with a range of 0.0002 across ROC bin-count tests. At threshold 0.72, sensitivity was 83.30% and specificity 48.10%. The robust core captured 87.16% of detected proxy inundation with 44.74% specificity. False positives are locations selected without detected proxy inundation, not verified non-flood areas."
+    },
+    {
+      "title": "04 / Exploring exposure",
+      "body": "Dynamic World 2024 built-up overlay: the baseline high-susceptibility area intersects 510.70 km² of mapped built-up land, compared with 327.07 km² in the robust core (35.96% smaller selected built-up area). This is spatial prioritization, not avoided damage. WorldPop 2020 is used only as an exploratory spatial population proxy. Its extracted total was 7.426 million versus 5.657 million in BPS SP2020 (~31.3% higher); the model has not been calibrated or reconciled by district. Population exposure estimates must not be published as counts of affected people."
+    }
+  ],
+  "limitations": [
+    "Administrative boundary vintage is 2015; contemporary boundaries may differ. The AOI totals 1,474.75 km² with SAR observation coverage of 99.54%.",
+    "The SAR acquisition is delayed relative to the flood event; no independent ground-truth samples are available. Urban flood detection and vegetation effects remain limitations.",
+    "The model uses expert-selected weights and score ranges. AUC is exploratory and evaluated against a remote-sensing proxy.",
+    "Source years differ (population 2020, land cover 2024, flood observations 2025). WorldPop totals differ materially from census totals.",
+    "The native 10 m inundation area is 33.0724 km². All three inundation-bearing RGB exports were corrected to 10 m and their exact blue-pixel footprint (33.0727 km² in projected grid units) reconciles with the native area within approximately 0.001%. This is a cartographic consistency check, not independent flood validation. Web map images are resampled for display and must not be used for area measurements."
+  ],
+  "sources": [
+    {
+      "name": "BNPB — flood event report (4 March 2025)",
+      "url": "https://www.bnpb.go.id/index.php/berita/banjir-melanda-wilayah-kota-dan-kabupaten-bekasi"
+    },
+    {
+      "name": "BPS — Sensus Penduduk 2020, Jawa Barat",
+      "url": "https://jabar.bps.go.id/id/statistics-table/2/NzMwIzI%3D/jum"
+    },
+    {
+      "name": "Copernicus Sentinel-1 GRD (GEE catalog)",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S1_GRD"
+    },
+    {
+      "name": "Dynamic World (Google / WRI)",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+    },
+    {
+      "name": "WorldPop 100 m residential population (CC BY 4.0)",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/WorldPop_GP_100m_pop"
+    },
+    {
+      "name": "MERIT Hydro",
+      "url": "https://developers.google.com/earth-engine/datasets/tags/merit"
+    },
+    {
+      "name": "Other datasets used: NASA SRTM, CHIRPS, FAO GAUL 2015, JRC Global Surface Water"
+    }
+  ],
+  "author": "Sarah Afsholnissa",
+  "year": "2026"
+}

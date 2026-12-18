@@ -1,0 +1,251 @@
+[
+  {
+    "id": "context",
+    "title": "Geographic context",
+    "description": "The study area extends across the Regency and City of Bekasi in West Java.",
+    "metric": "1,474.75",
+    "metricLabel": "km\u00b2 \u2022 study boundary",
+    "plate": "assets/bekasi/context-plate.webp",
+    "overlay": "assets/bekasi/context-overlay.webp",
+    "bounds": [
+      [
+        -6.51558437608448,
+        106.867918288383
+      ],
+      [
+        -5.8845792577103,
+        107.324634328294
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Study area",
+        "color": "#A6B9AA"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": null,
+    "source": "FAO GAUL 2015",
+    "displayNote": "60 m source export; RGB display only, not an analytic grid."
+  },
+  {
+    "id": "terrain",
+    "title": "Terrain & drainage",
+    "description": "Lower terrain and the derived river network provide context for the susceptibility model.",
+    "metric": "0\u2013100",
+    "metricLabel": "m \u2022 elevation display range",
+    "plate": "assets/bekasi/terrain-plate.webp",
+    "overlay": "assets/bekasi/terrain-overlay.webp",
+    "bounds": [
+      [
+        -6.51558437608448,
+        106.867918288383
+      ],
+      [
+        -5.8845792577103,
+        107.324634328294
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Derived drainage network",
+        "color": "#427FA3"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": {
+      "label": "Elevation (m)",
+      "colors": [
+        "#E8EDE3",
+        "#C7D4BC",
+        "#A6B99B",
+        "#718F71",
+        "#46664E",
+        "#243F32"
+      ],
+      "min": "0",
+      "max": "100+"
+    },
+    "source": "NASA SRTM; MERIT Hydro; FAO GAUL 2015",
+    "displayNote": "60 m source export; RGB display only, not an analytic grid."
+  },
+  {
+    "id": "inundation",
+    "title": "Potential inundation",
+    "description": "Change in radar backscatter after the March 2025 flood event identifies potential residual inundation.",
+    "metric": "12 Mar",
+    "metricLabel": "2025 \u2022 post-event scene",
+    "plate": "assets/bekasi/inundation-plate.webp",
+    "overlay": "assets/bekasi/inundation-overlay.webp",
+    "bounds": [
+      [
+        -6.51534961831131,
+        106.868280363342
+      ],
+      [
+        -5.8848519251219,
+        107.324265201561
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Potential inundation",
+        "color": "#427FA3"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": {
+      "label": "Terrain backdrop",
+      "colors": [
+        "#ECEDE7",
+        "#C9CEC5",
+        "#A5AEA2",
+        "#788578"
+      ],
+      "min": "Low",
+      "max": "High"
+    },
+    "source": "Copernicus Sentinel-1 (28 Feb, 12 Mar 2025); SRTM; FAO GAUL 2015",
+    "displayNote": "10 m source export; plate reduced for display; interactive overlay averaged to 20 m in Web Mercator. FSI and population retain their native analytical resolutions."
+  },
+  {
+    "id": "susceptibility",
+    "title": "Flood susceptibility",
+    "description": "A six-factor weighted index identifies relative spatial susceptibility, rather than a forecast of flooding.",
+    "metric": "77.0%",
+    "metricLabel": "high / very high \u2022 model domain",
+    "plate": "assets/bekasi/susceptibility-plate.webp",
+    "overlay": "assets/bekasi/susceptibility-overlay.webp",
+    "bounds": [
+      [
+        -6.51558437608448,
+        106.867918288383
+      ],
+      [
+        -5.8845792577103,
+        107.324634328294
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Very low  \u00b7  0\u20130.2",
+        "color": "#F3EAC2"
+      },
+      {
+        "label": "Low  \u00b7  0.2\u20130.4",
+        "color": "#E5CC88"
+      },
+      {
+        "label": "Moderate  \u00b7  0.4\u20130.6",
+        "color": "#DDA657"
+      },
+      {
+        "label": "High  \u00b7  0.6\u20130.8",
+        "color": "#C97848"
+      },
+      {
+        "label": "Very high  \u00b7  0.8\u20131.0",
+        "color": "#9E4038"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": null,
+    "source": "SRTM; MERIT Hydro; CHIRPS; Dynamic World 2024; FAO GAUL 2015",
+    "displayNote": "60 m source export; RGB display only, not an analytic grid."
+  },
+  {
+    "id": "robust",
+    "title": "Robust susceptibility core",
+    "description": "The intersection of six unique model configurations narrows the areas consistently classified high or very high.",
+    "metric": "27.6%",
+    "metricLabel": "less selected area \u2022 common evaluation domain",
+    "plate": "assets/bekasi/robust-plate.webp",
+    "overlay": "assets/bekasi/robust-overlay.webp",
+    "bounds": [
+      [
+        -6.51534961831131,
+        106.868280363342
+      ],
+      [
+        -5.8848519251219,
+        107.324265201561
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Baseline high / very high",
+        "color": "#A6B9AA"
+      },
+      {
+        "label": "Robust core",
+        "color": "#243F32"
+      },
+      {
+        "label": "Potential inundation",
+        "color": "#427FA3"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": null,
+    "source": "FSI sensitivity analysis; Copernicus Sentinel-1; FAO GAUL 2015",
+    "displayNote": "10 m source export; plate reduced for display; interactive overlay averaged to 20 m in Web Mercator. FSI and population retain their native analytical resolutions."
+  },
+  {
+    "id": "exposure",
+    "title": "Population proxy",
+    "description": "A modeled residential population surface is shown with potential inundation. Estimates are not a count of affected residents.",
+    "metric": "2020",
+    "metricLabel": "WorldPop \u2022 reference year",
+    "plate": "assets/bekasi/exposure-plate.webp",
+    "overlay": "assets/bekasi/exposure-overlay.webp",
+    "bounds": [
+      [
+        -6.51534961831131,
+        106.868280363342
+      ],
+      [
+        -5.8848519251219,
+        107.324265201561
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Potential inundation",
+        "color": "#427FA3"
+      },
+      {
+        "label": "Administrative boundary",
+        "color": "#343A36"
+      }
+    ],
+    "gradient": {
+      "label": "Estimated residents per native grid cell",
+      "colors": [
+        "#F5F3EA",
+        "#E8D9AF",
+        "#C99B56",
+        "#B75D48",
+        "#743A35"
+      ],
+      "min": "0",
+      "max": "500+"
+    },
+    "source": "WorldPop 2020 (CC BY 4.0); Copernicus Sentinel-1; FAO GAUL 2015",
+    "displayNote": "10 m source export; plate reduced for display; interactive overlay averaged to 20 m in Web Mercator. FSI and population retain their native analytical resolutions."
+  }
+]

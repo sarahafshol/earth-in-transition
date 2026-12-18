@@ -1,5 +1,67 @@
 [
-{"id":"bekasi-flood","title":"Living with Floods","location":"Bekasi, West Java","category":"Disaster Risk","status":"Planned","description":"Investigating flood susceptibility and settlement exposure.","methods":["Sentinel-1","DEM","Spatial overlay"],"cover":"","mapUrl":"","findings":[]},
-{"id":"yogyakarta-landcover","title":"A Changing Landscape","location":"Yogyakarta","category":"Land Cover","status":"Planned","description":"Exploring urban expansion and land cover transitions.","methods":["Landsat","Change detection"],"cover":"","mapUrl":"","findings":[]},
-{"id":"jakarta-heat","title":"The Urban Heat Crisis","location":"Jakarta","category":"Urban Climate","status":"Planned","description":"Examining surface temperature and vegetation patterns.","methods":["Landsat","NDVI","LST"],"cover":"","mapUrl":"","findings":[]}
+  {
+    "id": "bekasi-flood",
+    "title": "Living with Floods",
+    "location": "Bekasi, West Java",
+    "category": "Disaster Risk",
+    "status": "Published",
+    "description": "A satellite-based analysis of potential inundation, flood susceptibility and robust spatial priorities across Bekasi.",
+    "methods": [
+      "Sentinel-1 SAR change detection",
+      "Weighted multi-criteria GIS",
+      "Sensitivity analysis",
+      "ROC evaluation",
+      "Spatial exposure overlay"
+    ],
+    "cover": "assets/bekasi/cover.webp",
+    "mapUrl": "",
+    "findings": [
+      "33.07 km² of potential residual inundation detected on the 10 m SAR analysis grid (not peak flood extent).",
+      "27.57% reduction in selected observed area (274.59 km²) on a common evaluation domain.",
+      "90.63% of the baseline-captured potential inundation is retained.",
+      "ROC AUC ≈ 0.686 against the SAR-derived proxy, not independent flood ground truth."
+    ],
+    "question": "Can a robust susceptibility core retain most of the detected inundation while narrowing the area selected for further investigation?",
+    "studyUrl": "study.html?id=bekasi-flood",
+    "coordinates": [
+      -6.2,
+      107.09
+    ],
+    "limitations": "Exploratory model; not a flood prediction or operational hazard map. March 12 SAR imagery is eight days after the reported event; small flooded areas, urban flooding and vegetation may be missed. Uncalibrated WorldPop estimates are presented only as a spatial proxy, not an affected-person count.",
+    "sources": [
+      "Copernicus Sentinel-1; NASA SRTM; MERIT Hydro; CHIRPS; Dynamic World 2024; WorldPop 2020; FAO GAUL 2015; BNPB; BPS."
+    ],
+    "studyData": "data/bekasi/study.json"
+  },
+  {
+    "id": "yogyakarta-landcover",
+    "title": "A Changing Landscape",
+    "location": "Yogyakarta",
+    "category": "Land Cover",
+    "status": "Planned",
+    "description": "Exploring urban expansion and land cover transitions.",
+    "methods": [
+      "Landsat",
+      "Change detection"
+    ],
+    "cover": "",
+    "mapUrl": "",
+    "findings": []
+  },
+  {
+    "id": "jakarta-heat",
+    "title": "The Urban Heat Crisis",
+    "location": "Jakarta",
+    "category": "Urban Climate",
+    "status": "Planned",
+    "description": "Examining surface temperature and vegetation patterns.",
+    "methods": [
+      "Landsat",
+      "NDVI",
+      "LST"
+    ],
+    "cover": "",
+    "mapUrl": "",
+    "findings": []
+  }
 ]
