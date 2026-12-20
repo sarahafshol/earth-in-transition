@@ -1,0 +1,56 @@
+{
+  "layout": "landcover",
+  "title": "A Changing Landscape",
+  "subtitle": "Land cover, urban expansion and classification uncertainty in Yogyakarta, 2017–2025",
+  "eyebrow": "Yogyakarta, Indonesia · 2017–2025",
+  "status": "Exploratory research · 2026",
+  "intro": "How much has Yogyakarta’s land cover changed, and which apparent transitions remain consistent when the confidence threshold changes? This study compares two seasonal Dynamic World composites across all five administrative units, retaining only pixels with at least three valid observations in both years.",
+  "hero": "assets/yogyakarta/cover.webp",
+  "layers": "data/yogyakarta/layers.json",
+  "analysis": "data/yogyakarta/analysis.json",
+  "author": "Sarah Afsholnissa",
+  "year": 2026,
+  "metrics": [
+    {
+      "value": "2,614.49 km²",
+      "label": "Common observation domain",
+      "note": "82.78% of the 10 m raster study area"
+    },
+    {
+      "value": "+33.53 km²",
+      "label": "Net mapped built-up change",
+      "note": "Baseline; +11.72 km² on the ≥0.40 subset"
+    },
+    {
+      "value": "23.48%",
+      "label": "Mapped class transitions",
+      "note": "Not a verified physical land-change rate"
+    }
+  ],
+  "limitations": [
+    "The study covers 82.78% of the rasterized province, not the full administrative area.",
+    "Composite confidence is the maximum of mean class probabilities, not calibrated accuracy. Filtering changes the spatial domain and may exclude real changes.",
+    "The 2017 and 2025 June–November image counts differ (73 versus 100); seasonal and observational effects remain.",
+    "Shrub-to-trees transitions dominate in Gunungkidul and should not be interpreted as verified forest recovery. A coastal snow/ice label is a likely classification anomaly.",
+    "Three diagnostic example pairs were visually inspected using the same Sentinel-2 source imagery; this is neither independent validation nor a statistically representative accuracy assessment.",
+    "The 30 m Web Mercator images are display-only. All reported areas use an EPSG:32749 10 m analysis grid."
+  ],
+  "sources": [
+    {
+      "name": "Dynamic World V1 — Google / WRI / National Geographic Society",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/GOOGLE_DYNAMICWORLD_V1"
+    },
+    {
+      "name": "Brown et al. (2022), Dynamic World, Scientific Data",
+      "url": "https://doi.org/10.1038/s41597-022-01307-4"
+    },
+    {
+      "name": "Copernicus Sentinel-2 Harmonized Level-1C",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/COPERNICUS_S2_HARMONIZED"
+    },
+    {
+      "name": "FAO GAUL 2015 administrative boundaries",
+      "url": "https://developers.google.com/earth-engine/datasets/catalog/FAO_GAUL_2015_level2"
+    }
+  ]
+}

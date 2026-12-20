@@ -1,0 +1,1146 @@
+{
+  "area": [
+    {
+      "class_id": 0.0,
+      "class_name": "Water",
+      "area_2017_km2": 16.918436897194795,
+      "area_2025_km2": 16.167552847652427,
+      "share_2017_pct": 0.6471020787519411,
+      "share_2025_pct": 0.618382012453084,
+      "net_change_km2": -0.7508840495423676,
+      "change_percentage_points": -0.02872006629885715
+    },
+    {
+      "class_id": 1.0,
+      "class_name": "Trees",
+      "area_2017_km2": 1235.761241172734,
+      "area_2025_km2": 1563.1353972240681,
+      "share_2017_pct": 47.2658126080516,
+      "share_2025_pct": 59.78732970787384,
+      "net_change_km2": 327.37415605133424,
+      "change_percentage_points": 12.52151709982224
+    },
+    {
+      "class_id": 2.0,
+      "class_name": "Grass",
+      "area_2017_km2": 13.65282390021383,
+      "area_2025_km2": 17.255379453689848,
+      "share_2017_pct": 0.5221978117923782,
+      "share_2025_pct": 0.6599895712580707,
+      "net_change_km2": 3.6025555534760176,
+      "change_percentage_points": 0.13779175946569244
+    },
+    {
+      "class_id": 3.0,
+      "class_name": "Flooded vegetation",
+      "area_2017_km2": 1.5691478408078923,
+      "area_2025_km2": 2.2772457777290773,
+      "share_2017_pct": 0.0600172956772542,
+      "share_2025_pct": 0.0871008643145936,
+      "net_change_km2": 0.7080979369211851,
+      "change_percentage_points": 0.0270835686373394
+    },
+    {
+      "class_id": 4.0,
+      "class_name": "Crops",
+      "area_2017_km2": 238.29133549315856,
+      "area_2025_km2": 185.23967061510365,
+      "share_2017_pct": 9.114247343486351,
+      "share_2025_pct": 7.085109378055752,
+      "net_change_km2": -53.05166487805491,
+      "change_percentage_points": -2.029137965430599
+    },
+    {
+      "class_id": 5.0,
+      "class_name": "Shrub and scrub",
+      "area_2017_km2": 386.45845672563644,
+      "area_2025_km2": 74.01740425410483,
+      "share_2017_pct": 14.781393353182128,
+      "share_2025_pct": 2.831042634003382,
+      "net_change_km2": -312.44105247153163,
+      "change_percentage_points": -11.950350719178747
+    },
+    {
+      "class_id": 6.0,
+      "class_name": "Built-up",
+      "area_2017_km2": 719.7267592750153,
+      "area_2025_km2": 753.2590575435723,
+      "share_2017_pct": 27.528351755562184,
+      "share_2025_pct": 28.810906405661967,
+      "net_change_km2": 33.53229826855704,
+      "change_percentage_points": 1.282554650099783
+    },
+    {
+      "class_id": 7.0,
+      "class_name": "Bare ground",
+      "area_2017_km2": 1.318532122570007,
+      "area_2025_km2": 1.56056517758667,
+      "share_2017_pct": 0.050431661187194665,
+      "share_2025_pct": 0.05968902308059403,
+      "net_change_km2": 0.24203305501666295,
+      "change_percentage_points": 0.009257361893399367
+    },
+    {
+      "class_id": 8.0,
+      "class_name": "Snow and ice",
+      "area_2017_km2": 0.7960108743408509,
+      "area_2025_km2": 1.5804714081458926,
+      "share_2017_pct": 0.030446092308948614,
+      "share_2025_pct": 0.06045040329871124,
+      "net_change_km2": 0.7844605338050417,
+      "change_percentage_points": 0.03000431098976263
+    }
+  ],
+  "transitions": [
+    {
+      "area_km2": 13.159743185251136,
+      "changed": 0.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 0.0
+    },
+    {
+      "area_km2": 2.0259372610248936,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 1.0
+    },
+    {
+      "area_km2": 0.35839459084332065,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 2.0
+    },
+    {
+      "area_km2": 0.13932585430232033,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 3.0
+    },
+    {
+      "area_km2": 0.37768744503413215,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 4.0
+    },
+    {
+      "area_km2": 0.007897676596518122,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 5.0
+    },
+    {
+      "area_km2": 0.54987278946985,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 6.0
+    },
+    {
+      "area_km2": 0.00805192556993073,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 7.0
+    },
+    {
+      "area_km2": 0.2915261691026875,
+      "changed": 1.0,
+      "from_class": "Water",
+      "from_id": 0.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 8.0
+    },
+    {
+      "area_km2": 1.0068607446483542,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 10.0
+    },
+    {
+      "area_km2": 1147.2287874735323,
+      "changed": 0.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 11.0
+    },
+    {
+      "area_km2": 1.4439781733681816,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 12.0
+    },
+    {
+      "area_km2": 0.21673567888641349,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 13.0
+    },
+    {
+      "area_km2": 11.228543093368183,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 14.0
+    },
+    {
+      "area_km2": 8.268525128385408,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 15.0
+    },
+    {
+      "area_km2": 65.79492151318044,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 16.0
+    },
+    {
+      "area_km2": 0.4025751889140114,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 17.0
+    },
+    {
+      "area_km2": 0.17031417837686005,
+      "changed": 1.0,
+      "from_class": "Trees",
+      "from_id": 1.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 18.0
+    },
+    {
+      "area_km2": 0.04457300752596387,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 20.0
+    },
+    {
+      "area_km2": 6.1507446497240235,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 21.0
+    },
+    {
+      "area_km2": 4.244092022675988,
+      "changed": 0.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 22.0
+    },
+    {
+      "area_km2": 0.05787822463465671,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 23.0
+    },
+    {
+      "area_km2": 2.124006281875599,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 24.0
+    },
+    {
+      "area_km2": 0.606904791992187,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 25.0
+    },
+    {
+      "area_km2": 0.42012194011119797,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 26.0
+    },
+    {
+      "area_km2": 0.0010007048416137696,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 27.0
+    },
+    {
+      "area_km2": 0.0035022768325805665,
+      "changed": 1.0,
+      "from_class": "Grass",
+      "from_id": 2.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 28.0
+    },
+    {
+      "area_km2": 0.10654053600101848,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 30.0
+    },
+    {
+      "area_km2": 0.6478854800297164,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 31.0
+    },
+    {
+      "area_km2": 0.06833980881652835,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 32.0
+    },
+    {
+      "area_km2": 0.25934219358816707,
+      "changed": 0.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 33.0
+    },
+    {
+      "area_km2": 0.39638397809603804,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 34.0
+    },
+    {
+      "area_km2": 0.07454585153198237,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 35.0
+    },
+    {
+      "area_km2": 0.010506432006835934,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 36.0
+    },
+    {
+      "area_km2": 0.0003001589584350586,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 37.0
+    },
+    {
+      "area_km2": 0.005303401779174809,
+      "changed": 1.0,
+      "from_class": "Flooded vegetation",
+      "from_id": 3.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 38.0
+    },
+    {
+      "area_km2": 1.0430960617435223,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 40.0
+    },
+    {
+      "area_km2": 38.1160335823128,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 41.0
+    },
+    {
+      "area_km2": 4.962741364009029,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 42.0
+    },
+    {
+      "area_km2": 1.472741091300216,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 43.0
+    },
+    {
+      "area_km2": 145.86391719212807,
+      "changed": 0.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 44.0
+    },
+    {
+      "area_km2": 3.9193110435528644,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 45.0
+    },
+    {
+      "area_km2": 42.5990014443884,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 46.0
+    },
+    {
+      "area_km2": 0.0495277662963867,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 47.0
+    },
+    {
+      "area_km2": 0.2649659474506751,
+      "changed": 1.0,
+      "from_class": "Crops",
+      "from_id": 4.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 48.0
+    },
+    {
+      "area_km2": 0.11147465996291214,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 50.0
+    },
+    {
+      "area_km2": 301.33886135876855,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 51.0
+    },
+    {
+      "area_km2": 5.373768624934389,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 52.0
+    },
+    {
+      "area_km2": 0.09671440090673114,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 53.0
+    },
+    {
+      "area_km2": 9.26381760102883,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 54.0
+    },
+    {
+      "area_km2": 57.33727866118858,
+      "changed": 0.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 55.0
+    },
+    {
+      "area_km2": 12.634481789547799,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 56.0
+    },
+    {
+      "area_km2": 0.2009636504777197,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 57.0
+    },
+    {
+      "area_km2": 0.1010959787971647,
+      "changed": 1.0,
+      "from_class": "Shrub and scrub",
+      "from_id": 5.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 58.0
+    },
+    {
+      "area_km2": 0.5703172341760971,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 60.0
+    },
+    {
+      "area_km2": 67.31527705466235,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 61.0
+    },
+    {
+      "area_km2": 0.7834813572865502,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 62.0
+    },
+    {
+      "area_km2": 0.03420814217026654,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 63.0
+    },
+    {
+      "area_km2": 15.96710257789437,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 64.0
+    },
+    {
+      "area_km2": 3.7012375378656435,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 65.0
+    },
+    {
+      "area_km2": 631.1352809835847,
+      "changed": 0.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 66.0
+    },
+    {
+      "area_km2": 0.06530667549549177,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 67.0
+    },
+    {
+      "area_km2": 0.15454771182669846,
+      "changed": 1.0,
+      "from_class": "Built-up",
+      "from_id": 6.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 68.0
+    },
+    {
+      "area_km2": 0.009155698587125893,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 70.0
+    },
+    {
+      "area_km2": 0.21078479910403994,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 71.0
+    },
+    {
+      "area_km2": 0.020583511755879726,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 72.0
+    },
+    {
+      "area_km2": 0.0003001919403076172,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 73.0
+    },
+    {
+      "area_km2": 0.018212445671081542,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 74.0
+    },
+    {
+      "area_km2": 0.09910153893621104,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 75.0
+    },
+    {
+      "area_km2": 0.10143710014136827,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 76.0
+    },
+    {
+      "area_km2": 0.8314372818304111,
+      "changed": 0.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 77.0
+    },
+    {
+      "area_km2": 0.02751955460357668,
+      "changed": 1.0,
+      "from_class": "Bare ground",
+      "from_id": 7.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 78.0
+    },
+    {
+      "area_km2": 0.11579171975630219,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Water",
+      "to_id": 0.0,
+      "transition_code": 80.0
+    },
+    {
+      "area_km2": 0.10108556484611363,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Trees",
+      "to_id": 1.0,
+      "transition_code": 81.0
+    },
+    {
+      "area_km2": 0.0,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Grass",
+      "to_id": 2.0,
+      "transition_code": 82.0
+    },
+    {
+      "area_km2": 0.0,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Flooded vegetation",
+      "to_id": 3.0,
+      "transition_code": 83.0
+    },
+    {
+      "area_km2": 0.0,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Crops",
+      "to_id": 4.0,
+      "transition_code": 84.0
+    },
+    {
+      "area_km2": 0.0026020240631103517,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Shrub and scrub",
+      "to_id": 5.0,
+      "transition_code": 85.0
+    },
+    {
+      "area_km2": 0.013433551096179441,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Built-up",
+      "to_id": 6.0,
+      "transition_code": 86.0
+    },
+    {
+      "area_km2": 0.001401825202672622,
+      "changed": 1.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Bare ground",
+      "to_id": 7.0,
+      "transition_code": 87.0
+    },
+    {
+      "area_km2": 0.5616961893764723,
+      "changed": 0.0,
+      "from_class": "Snow and ice",
+      "from_id": 8.0,
+      "to_class": "Snow and ice",
+      "to_id": 8.0,
+      "transition_code": 88.0
+    }
+  ],
+  "administrative": [
+    {
+      "administrative_code": 17981.0,
+      "administrative_unit": "Bantul",
+      "built_2017_km2": 197.0574352621041,
+      "built_2025_km2": 204.1712353442033,
+      "built_gain_km2": 24.305281133574542,
+      "built_loss_km2": 17.191481051475307,
+      "built_net_km2": 7.113800082099203,
+      "built_net_share_pct": 1.648234643804008,
+      "changed_km2": 67.41320529266379,
+      "changed_pct": 15.619328506692028,
+      "coverage_pct": 85.05907774114901,
+      "crops_2017_km2": 84.39239747853713,
+      "crops_2025_km2": 69.6340635235588,
+      "crops_net_km2": -14.75833395497834,
+      "crops_to_built_km2": 13.470528642197491,
+      "domain_km2": 431.60117455613357,
+      "raster_area_km2": 507.4134190233971,
+      "retained_baseline_pct": 100.0,
+      "scenario": "S0_Baseline",
+      "shrub_to_trees_km2": 9.822680395374917
+    },
+    {
+      "administrative_code": 17981.0,
+      "administrative_unit": "Bantul",
+      "built_2017_km2": 150.62561146580418,
+      "built_2025_km2": 152.0748489134894,
+      "built_gain_km2": 3.2679851371842044,
+      "built_loss_km2": 1.8187476894989911,
+      "built_net_km2": 1.4492374476852206,
+      "built_net_share_pct": 0.5405894371243607,
+      "changed_km2": 7.130225268750391,
+      "changed_pct": 2.6596914610233586,
+      "coverage_pct": 52.83358050555523,
+      "crops_2017_km2": 15.428285298830966,
+      "crops_2025_km2": 14.338522999589777,
+      "crops_net_km2": -1.0897622992411886,
+      "crops_to_built_km2": 1.1372646533050543,
+      "domain_km2": 268.0846772357168,
+      "raster_area_km2": 507.4134190233971,
+      "retained_baseline_pct": 62.11398231513618,
+      "scenario": "S1_4000",
+      "shrub_to_trees_km2": 1.7607327018740184
+    },
+    {
+      "administrative_code": 17982.0,
+      "administrative_unit": "Gunungkidul",
+      "built_2017_km2": 144.09308997469415,
+      "built_2025_km2": 135.59419092001397,
+      "built_gain_km2": 29.916501861249714,
+      "built_loss_km2": 38.415400915929894,
+      "built_net_km2": -8.49889905468018,
+      "built_net_share_pct": -0.7099951979723493,
+      "changed_km2": 386.6671762635306,
+      "changed_pct": 32.30204719391923,
+      "coverage_pct": 81.08759199361104,
+      "crops_2017_km2": 17.4737755900125,
+      "crops_2025_km2": 10.340251766103112,
+      "crops_net_km2": -7.133523823909389,
+      "crops_to_built_km2": 1.180188431239588,
+      "domain_km2": 1197.0361319276371,
+      "raster_area_km2": 1476.2260199093748,
+      "retained_baseline_pct": 100.0,
+      "scenario": "S0_Baseline",
+      "shrub_to_trees_km2": 284.5226710024291
+    },
+    {
+      "administrative_code": 17982.0,
+      "administrative_unit": "Gunungkidul",
+      "built_2017_km2": 67.2109924278451,
+      "built_2025_km2": 65.9991539269866,
+      "built_gain_km2": 2.9506036917644454,
+      "built_loss_km2": 4.1624421926229465,
+      "built_net_km2": -1.211838500858505,
+      "built_net_share_pct": -0.20959133964668525,
+      "changed_km2": 62.153924304074266,
+      "changed_pct": 10.749719743976533,
+      "coverage_pct": 39.16684206021779,
+      "crops_2017_km2": 0.43067991771327113,
+      "crops_2025_km2": 0.30256169587336645,
+      "crops_net_km2": -0.12811822183990468,
+      "crops_to_built_km2": 0.008706755584716801,
+      "domain_km2": 578.191113669744,
+      "raster_area_km2": 1476.2260199093748,
+      "retained_baseline_pct": 48.30189317165045,
+      "scenario": "S1_4000",
+      "shrub_to_trees_km2": 53.76466416850178
+    },
+    {
+      "administrative_code": 17983.0,
+      "administrative_unit": "Kota Yogyakarta",
+      "built_2017_km2": 30.923724344961123,
+      "built_2025_km2": 30.939034874097782,
+      "built_gain_km2": 0.042529230003356906,
+      "built_loss_km2": 0.027218700866699225,
+      "built_net_km2": 0.015310529136659312,
+      "built_net_share_pct": 0.04929956254923686,
+      "changed_km2": 0.07355054914093015,
+      "changed_pct": 0.2368311287963222,
+      "coverage_pct": 92.58593810058629,
+      "crops_2017_km2": 0.0359246633300781,
+      "crops_2025_km2": 0.0039026829986572274,
+      "crops_net_km2": -0.03202198033142087,
+      "crops_to_built_km2": 0.032122052215576145,
+      "domain_km2": 31.05611560217853,
+      "raster_area_km2": 33.5430155370234,
+      "retained_baseline_pct": 100.0,
+      "scenario": "S0_Baseline",
+      "shrub_to_trees_km2": 0.0
+    },
+    {
+      "administrative_code": 17983.0,
+      "administrative_unit": "Kota Yogyakarta",
+      "built_2017_km2": 30.797537913877445,
+      "built_2025_km2": 30.80614382079883,
+      "built_gain_km2": 0.010907495025634768,
+      "built_loss_km2": 0.002301588104248047,
+      "built_net_km2": 0.008605906921385298,
+      "built_net_share_pct": 0.027886043966441704,
+      "changed_km2": 0.013209083129882816,
+      "changed_pct": 0.042801889014272794,
+      "coverage_pct": 92.00419578187336,
+      "crops_2017_km2": 0.009906804145812992,
+      "crops_2025_km2": 0.0,
+      "crops_net_km2": -0.009906804145812992,
+      "crops_to_built_km2": 0.009906804145812992,
+      "domain_km2": 30.860981685827213,
+      "raster_area_km2": 33.5430155370234,
+      "retained_baseline_pct": 99.37167313887242,
+      "scenario": "S1_4000",
+      "shrub_to_trees_km2": 0.0
+    },
+    {
+      "administrative_code": 17984.0,
+      "administrative_unit": "Kulonprogo",
+      "built_2017_km2": 74.77181544644361,
+      "built_2025_km2": 81.19154068273863,
+      "built_gain_km2": 19.013718886222208,
+      "built_loss_km2": 12.593993649927196,
+      "built_net_km2": 6.419725236295022,
+      "built_net_share_pct": 1.3738990732894916,
+      "changed_km2": 65.43386697609154,
+      "changed_pct": 14.003641260522734,
+      "coverage_pct": 82.61034675693035,
+      "crops_2017_km2": 52.565815413113356,
+      "crops_2025_km2": 48.6488777628749,
+      "crops_net_km2": -3.9169376502384523,
+      "crops_to_built_km2": 3.858122216690177,
+      "domain_km2": 467.263233603065,
+      "raster_area_km2": 565.6231355352171,
+      "retained_baseline_pct": 100.0,
+      "scenario": "S0_Baseline",
+      "shrub_to_trees_km2": 5.1077557783979275
+    },
+    {
+      "administrative_code": 17984.0,
+      "administrative_unit": "Kulonprogo",
+      "built_2017_km2": 45.814406249641806,
+      "built_2025_km2": 48.623532979520874,
+      "built_gain_km2": 4.308767824972147,
+      "built_loss_km2": 1.4996410950930725,
+      "built_net_km2": 2.8091267298790683,
+      "built_net_share_pct": 0.867836584370388,
+      "changed_km2": 6.389248536450046,
+      "changed_pct": 1.973860263258757,
+      "coverage_pct": 57.22768961769803,
+      "crops_2017_km2": 2.9576923054809905,
+      "crops_2025_km2": 2.865103322913259,
+      "crops_net_km2": -0.09258898256773129,
+      "crops_to_built_km2": 0.08404855694580075,
+      "domain_km2": 323.6930524099855,
+      "raster_area_km2": 565.6231355352171,
+      "retained_baseline_pct": 69.27423968583824,
+      "scenario": "S1_4000",
+      "shrub_to_trees_km2": 0.41764378565216054
+    },
+    {
+      "administrative_code": 17985.0,
+      "administrative_unit": "Sleman",
+      "built_2017_km2": 272.8806942467742,
+      "built_2025_km2": 301.36305572246505,
+      "built_gain_km2": 48.845745448869266,
+      "built_loss_km2": 20.36338397317837,
+      "built_net_km2": 28.482361475690823,
+      "built_net_share_pct": 5.842103208553448,
+      "changed_km2": 94.2833700369087,
+      "changed_pct": 19.338746861841685,
+      "coverage_pct": 84.6990767040131,
+      "crops_2017_km2": 83.82342234811249,
+      "crops_2025_km2": 56.61257487953031,
+      "crops_net_km2": -27.21084746858218,
+      "crops_to_built_km2": 24.058040102030198,
+      "domain_km2": 487.5360886125681,
+      "raster_area_km2": 575.6096849984533,
+      "retained_baseline_pct": 100.0,
+      "scenario": "S0_Baseline",
+      "shrub_to_trees_km2": 1.8857541825671358
+    },
+    {
+      "administrative_code": 17985.0,
+      "administrative_unit": "Sleman",
+      "built_2017_km2": 214.34900042375156,
+      "built_2025_km2": 223.01705346955833,
+      "built_gain_km2": 11.216753145555058,
+      "built_loss_km2": 2.5487000997482903,
+      "built_net_km2": 8.668053045806772,
+      "built_net_share_pct": 2.888881236109493,
+      "changed_km2": 14.527750746155448,
+      "changed_pct": 4.841796227094724,
+      "coverage_pct": 52.12712584724897,
+      "crops_2017_km2": 9.975216017733946,
+      "crops_2025_km2": 6.699890341095146,
+      "crops_net_km2": -3.2753256766387997,
+      "crops_to_built_km2": 3.2907418843643237,
+      "domain_km2": 300.0487848880971,
+      "raster_area_km2": 575.6096849984533,
+      "retained_baseline_pct": 61.54391272694847,
+      "scenario": "S1_4000",
+      "shrub_to_trees_km2": 0.20240298638817264
+    }
+  ],
+  "sensitivity": [
+    {
+      "threshold": 0,
+      "domain": 2614.4927443015745,
+      "retained": 100,
+      "changed": 613.8711691183661,
+      "changed_pct": 23.479551452431103,
+      "built_gain": 122.12377655994965,
+      "built_loss": 88.59147829138502,
+      "built_net": 33.53229826856463,
+      "crop": 42.59900144440361,
+      "shrub": 301.3388613587539,
+      "snow": 1.8147860931102682
+    },
+    {
+      "threshold": 0.4,
+      "domain": 1500.8786098893243,
+      "retained": 57.40611111507575,
+      "changed": 90.21435793856,
+      "changed_pct": 6.01076978138908,
+      "built_gain": 21.755017294501474,
+      "built_loss": 10.03183266506754,
+      "built_net": 11.723184629433934,
+      "crop": 4.530668654345703,
+      "shrub": 56.145443642416154,
+      "snow": 0.2073204928677728
+    },
+    {
+      "threshold": 0.5,
+      "domain": 1033.8607087993082,
+      "retained": 39.54345297200322,
+      "changed": 6.023473845608612,
+      "changed_pct": 0.5826194761385289,
+      "built_gain": 3.3166481942575206,
+      "built_loss": 0.5340609862098542,
+      "built_net": 2.7825872080476666,
+      "crop": 0.40807463410949735,
+      "shrub": 2.079068113947222,
+      "snow": 0.027655130392934758
+    },
+    {
+      "threshold": 0.6,
+      "domain": 680.7793596080979,
+      "retained": 26.038678481395934,
+      "changed": 0.4841242599083096,
+      "changed_pct": 0.07111324000583741,
+      "built_gain": 0.4708149488655239,
+      "built_loss": 0.010107022315979005,
+      "built_net": 0.4607079265495449,
+      "crop": 0.005203454811096192,
+      "shrub": 0.0011008499221801756,
+      "snow": 1.9622904459635414e-05
+    }
+  ],
+  "domain_km2": 2614.4927443016713,
+  "raster_area_km2": 3158.4152750034573,
+  "study_area_km2": 3172.0968308826878,
+  "files": [
+    "Yogyakarta_LC_Area_Statistics_2017_2025.csv",
+    "Yogyakarta_LC_Transition_Matrix_2017_2025.csv",
+    "Yogyakarta_Administrative_Statistics_V1.csv",
+    "Yogyakarta_Confidence_Sensitivity.csv"
+  ],
+  "palette": [
+    "#419bdf",
+    "#397d49",
+    "#88b053",
+    "#7a87c6",
+    "#e49635",
+    "#dfc35a",
+    "#c4281b",
+    "#a59b8f",
+    "#b39fe1"
+  ],
+  "grid": {
+    "crs": "EPSG:3857",
+    "size": [
+      3085,
+      2486
+    ],
+    "transform": [
+      12245520.0,
+      30.0,
+      0.0,
+      -841980.0,
+      0.0,
+      -30.0
+    ],
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ]
+  }
+}

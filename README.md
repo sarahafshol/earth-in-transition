@@ -1,23 +1,26 @@
-# Earth in Transition V2
-Replace index.html, style.css, app.js and add studio.html and studio.js at repository root. Existing data/projects.json can remain unchanged. Use a local HTTP server or Vercel. Studio edits a local draft and exports the full JSON; replace data/projects.json in GitHub and commit to main. No credentials required. Map uses Leaflet and OpenStreetMap tiles (internet required). Markers are approximate study locations, not results. Cover illustrations are decorative. Use licensed imagery and cite sources. mapUrl accepts an embeddable HTTPS URL or relative HTML file. No backend or authentication; Studio does not write to GitHub. 
+# Earth in Transition — V4
+Independent research atlas by Sarah Afsholnissa.
 
-## V3 — Living with Floods
-This is the publication-ready portfolio edition of the first full study. The previous homepage, filters, atlas and Studio are retained. The Bekasi card links to the reusable study page.
+## Studies
+- Living with Floods — Bekasi flood susceptibility and SAR-derived potential residual inundation.
+- A Changing Landscape — Yogyakarta land-cover transitions, 2017–2025.
 
-### Upload
-1. Back up your current GitHub repository (download ZIP) and extract this ZIP.
-2. Upload the contents of the extracted folder, not the enclosing ZIP, to the repository root. Preserve the nested `assets/bekasi/` and `data/bekasi/` paths. Replace existing `app.js`, `data/projects.json`, and README.md only after ensuring no other current projects will be lost. This package uses the earlier V2 snapshot, not the live GitHub repo.
-3. Commit to main. Vercel will ordinarily redeploy if connected to the branch. Check the deployment and open the Bekasi card → Read full investigation.
-4. The project is marked Published for the portfolio release. No uncalibrated population exposure counts are publicly displayed as affected people.
+## Deploy to the existing GitHub / Vercel website
+1. Back up the current repository by downloading its ZIP. This release is built from the earlier V3 workspace snapshot, not a fresh checkout of your live repository. If the current repository includes any additional changes, merge them before replacing files.
+2. Extract this ZIP. Upload the files **inside** it directly to the existing repository root (do not upload the enclosing folder or the ZIP). Preserve the `assets/bekasi/`, `assets/yogyakarta/`, `data/bekasi/` and `data/yogyakarta/` paths. GitHub's browser upload can accept folders dragged into the upload area. Keep the repository root's existing configuration files if any.
+3. Commit to main. Vercel should deploy automatically if the repository and branch remain connected. Check the deployment status.
+4. Test the homepage, Research, Atlas and About navigation, then both `study.html?id=bekasi-flood` and `study.html?id=yogyakarta-landcover`. On Yogyakarta, test the before/after slider, all map tabs, confidence scenarios, district comparisons, transition diagram and CSV downloads. Test at mobile width as well.
+5. Interactive maps use Leaflet and OpenStreetMap tiles (requires internet). Static research maps remain visible if the external map library cannot load. Serve the site over HTTP(S), not a file:// URL.
 
-### Adding future projects without redesigning the website
-- Use Studio to edit/add standard project records, download the complete projects.json and replace data/projects.json in GitHub.
-- For a full research page, create a unique folder under data/ and assets/. Copy data/bekasi/study.json and layers.json as starting structures, then change all values and paths (including the overlay bounds, legends, and sources).
-- In the project record, set `studyUrl` to `study.html?id=YOUR-ID` and `studyData` to your study JSON path. The updated Studio exposes both fields, so you can set them there. Status can also be changed in Studio.
-- Upload new assets and data files, replace projects.json and commit. Core design files remain unchanged.
-- Interactive overlays are georeferenced RGB imagery from UTM 48S to EPSG:3857. The context, terrain and FSI plates use 60 m exports; the three inundation-bearing maps use corrected 10 m source exports, with RGB area averaging to 20 m for web overlays. The publication plates are reduced for display; source analytical resolutions are unchanged. They are RGB pictures, not original analytical rasters. Full-size static plates remain usable offline with a local HTTP server. Live basemap requires Leaflet and OpenStreetMap internet access.
-- Source files are personal portfolio analysis; do not use the display maps as an authoritative flood forecast or emergency response map.
+## Update the content
+Use Content Studio (footer link) to edit/add project records and export the complete projects.json. Replace `data/projects.json` in GitHub and commit. Studio is a local draft editor, not a remote CMS; it does not write to GitHub.
+For a full study, create a new folder in data/ and assets/. Set studyUrl and studyData in the project record. The generic study renderer uses the Bekasi JSON structure; the dedicated Yogyakarta renderer uses layout=landcover and three JSON files in data/yogyakarta/. Keep existing projects and asset paths. The homepage uses a published project's featured and heroMap fields to select the featured map.
 
-### QA and limitations
-WorldPop 2020 extracted total: 7,426,187. BPS SP2020 total: 5,656,693. Difference ~31.3%. Diagnose before presenting absolute population exposure. BPS source linked in study.
-Native 10 m flood area 33.072418665 km². All three corrected 10 m RGB exports have 330,727 exact blue pixels (33.0727 km² in projected units), matching the native area within ~0.001%. This reconciles the earlier 60 m rendering discrepancy, not independent flood validation. Web images are display-only; use the analytic raster for area statistics.
+## Yogyakarta analytical scope
+Six co-registered source GeoTIFFs and three exported CSVs were supplied by the researcher. Original CSVs are preserved, and the supplied confidence scenario results are recorded in a fourth CSV. Web maps are display-only WebP images derived from the GeoTIFFs on their common EPSG:3857 display grid (30 m). Original analytical resolution: 10 m, EPSG:32749. Do not compute analytical area from the WebPs. Data contains all nine classes, 81 transition cells and ten administrative scenario records. Two date-matched seasonal composites retain at least three valid observations per pixel in both years. Threshold sensitivity changes the sample domain; confidence is not independent accuracy. Visual diagnostic examples do not establish classification accuracy. Snow/ice labels are retained as potential anomalies, not interpreted as genuine snow. Study is a portfolio research release, not a peer-reviewed publication.
+
+## Bekasi analytical scope
+Original V3 analytical content and display assets retained. WorldPop 2020 extracted total (7,426,187) differs from BPS SP2020 (5,656,693); uncalibrated counts must not be presented as directly affected people. Original native 10 m flood area 33.072418665 km². Corrected 10 m RGB export color area matches native area to approximately 0.001%, but this is not independent validation. SAR imagery postdates the reported flood peak. No operational hazard or emergency response claims are made.
+
+## QA
+JSON/CSV reconciliation, source image grid checks, and JavaScript syntax checks were performed. Live browser/deployment and mobile verification remain necessary after upload.

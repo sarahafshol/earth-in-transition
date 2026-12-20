@@ -1,0 +1,268 @@
+[
+  {
+    "id": "land-2017",
+    "title": "Land cover · 2017",
+    "overlay": "assets/yogyakarta/land-2017.webp",
+    "plate": "assets/yogyakarta/land-2017.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Dominant class by mean Dynamic World probability, June–November 2017, on the shared observation domain.",
+    "legend": [
+      {
+        "label": "Water",
+        "color": "#419bdf"
+      },
+      {
+        "label": "Trees",
+        "color": "#397d49"
+      },
+      {
+        "label": "Grass",
+        "color": "#88b053"
+      },
+      {
+        "label": "Flooded vegetation",
+        "color": "#7a87c6"
+      },
+      {
+        "label": "Crops",
+        "color": "#e49635"
+      },
+      {
+        "label": "Shrub and scrub",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "Built-up",
+        "color": "#c4281b"
+      },
+      {
+        "label": "Bare ground",
+        "color": "#a59b8f"
+      },
+      {
+        "label": "Snow/ice label (anomaly)",
+        "color": "#b39fe1"
+      },
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  },
+  {
+    "id": "land-2025",
+    "title": "Land cover · 2025",
+    "overlay": "assets/yogyakarta/land-2025.webp",
+    "plate": "assets/yogyakarta/land-2025.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Dominant class by mean Dynamic World probability, June–November 2025, on the shared observation domain.",
+    "legend": [
+      {
+        "label": "Water",
+        "color": "#419bdf"
+      },
+      {
+        "label": "Trees",
+        "color": "#397d49"
+      },
+      {
+        "label": "Grass",
+        "color": "#88b053"
+      },
+      {
+        "label": "Flooded vegetation",
+        "color": "#7a87c6"
+      },
+      {
+        "label": "Crops",
+        "color": "#e49635"
+      },
+      {
+        "label": "Shrub and scrub",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "Built-up",
+        "color": "#c4281b"
+      },
+      {
+        "label": "Bare ground",
+        "color": "#a59b8f"
+      },
+      {
+        "label": "Snow/ice label (anomaly)",
+        "color": "#b39fe1"
+      },
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  },
+  {
+    "id": "built-dynamics",
+    "title": "Built-up dynamics",
+    "overlay": "assets/yogyakarta/built-dynamics.webp",
+    "plate": "assets/yogyakarta/built-dynamics.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Mapped class gains and losses; a built-up loss is not verified demolition.",
+    "legend": [
+      {
+        "label": "Other / stable",
+        "color": "#ede9de"
+      },
+      {
+        "label": "Built-up gain",
+        "color": "#b64f36"
+      },
+      {
+        "label": "Built-up loss",
+        "color": "#4d7899"
+      },
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  },
+  {
+    "id": "cropland-conversion",
+    "title": "Cropland conversion",
+    "overlay": "assets/yogyakarta/cropland-conversion.webp",
+    "plate": "assets/yogyakarta/cropland-conversion.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Pixels labeled crops in 2017 and built-up in 2025, separated by minimum composite probability.",
+    "legend": [
+      {
+        "label": "Other",
+        "color": "#ede9de"
+      },
+      {
+        "label": "Crops → built-up, below 0.40",
+        "color": "#edc38d"
+      },
+      {
+        "label": "Crops → built-up, both ≥ 0.40",
+        "color": "#b64f36"
+      },
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  },
+  {
+    "id": "vegetation-transition",
+    "title": "Vegetation transition",
+    "overlay": "assets/yogyakarta/vegetation-transition.webp",
+    "plate": "assets/yogyakarta/vegetation-transition.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Pixels labeled shrub/scrub in 2017 and trees in 2025. This may reflect spectral or classification differences, not confirmed forest recovery.",
+    "legend": [
+      {
+        "label": "Other",
+        "color": "#ede9de"
+      },
+      {
+        "label": "Shrub → trees, below 0.40",
+        "color": "#b0cf99"
+      },
+      {
+        "label": "Shrub → trees, both ≥ 0.40",
+        "color": "#386b50"
+      },
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  },
+  {
+    "id": "observation-confidence",
+    "title": "Observation & confidence",
+    "overlay": "assets/yogyakarta/observation-confidence.webp",
+    "plate": "assets/yogyakarta/observation-confidence.webp",
+    "bounds": [
+      [
+        -8.20540577803129,
+        110.003377779913
+      ],
+      [
+        -7.54176202037407,
+        110.834768575365
+      ]
+    ],
+    "description": "Common valid domain requires at least three observations per year. The 0.40 subset is a sensitivity scenario, not a calibrated accuracy filter.",
+    "legend": [
+      {
+        "label": "Excluded observations",
+        "color": "#cccac3"
+      },
+      {
+        "label": "Common domain, below 0.40",
+        "color": "#e4c994"
+      },
+      {
+        "label": "Both years ≥ 0.40",
+        "color": "#386b50"
+      }
+    ],
+    "source": "Dynamic World V1 / Sentinel-2; FAO GAUL 2015; analysis by Sarah Afsholnissa",
+    "displayNote": "30 m Web Mercator display; statistics at 10 m in UTM 49S."
+  }
+]

@@ -36,17 +36,37 @@
   {
     "id": "yogyakarta-landcover",
     "title": "A Changing Landscape",
-    "location": "Yogyakarta",
+    "location": "Daerah Istimewa Yogyakarta",
     "category": "Land Cover",
-    "status": "Planned",
-    "description": "Exploring urban expansion and land cover transitions.",
+    "status": "Published",
+    "description": "Eight years of mapped land-cover transitions, urban expansion and classification uncertainty across five districts.",
     "methods": [
-      "Landsat",
-      "Change detection"
+      "Dynamic World / Sentinel-2",
+      "10 m seasonal probability composites",
+      "Transition matrix",
+      "Confidence sensitivity",
+      "Administrative zonal statistics"
     ],
-    "cover": "",
+    "cover": "assets/yogyakarta/cover.webp",
     "mapUrl": "",
-    "findings": []
+    "findings": [
+      "Sleman leads net mapped built-up gain in both baseline and ≥0.40 scenarios.",
+      "Sleman and Bantul account for 88.10% of baseline crops-to-built-up transitions.",
+      "Mapped class-change area is highly sensitive to probability thresholds."
+    ],
+    "heroMap": "assets/yogyakarta/land-2025.webp",
+    "featured": true,
+    "question": "How does the interpretation of mapped land-cover change respond to classification confidence?",
+    "limitations": "Exploratory classification; domain covers 82.78% of raster AOI. No independent accuracy validation.",
+    "sources": [
+      "Dynamic World V1 (Google / WRI / National Geographic Society); Copernicus Sentinel-2; FAO GAUL 2015"
+    ],
+    "coordinates": [
+      -7.8,
+      110.37
+    ],
+    "studyData": "data/yogyakarta/study.json",
+    "studyUrl": "study.html?id=yogyakarta-landcover"
   },
   {
     "id": "jakarta-heat",
