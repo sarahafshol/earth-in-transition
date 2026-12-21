@@ -55,7 +55,6 @@
       "Mapped class-change area is highly sensitive to probability thresholds."
     ],
     "heroMap": "assets/yogyakarta/land-2025.webp",
-    "featured": true,
     "question": "How does the interpretation of mapped land-cover change respond to classification confidence?",
     "limitations": "Exploratory classification; domain covers 82.78% of raster AOI. No independent accuracy validation.",
     "sources": [
@@ -67,6 +66,38 @@
     ],
     "studyData": "data/yogyakarta/study.json",
     "studyUrl": "study.html?id=yogyakarta-landcover"
+  },
+  {
+    "id": "garut-watershed",
+    "title": "Rethinking the Watershed",
+    "location": "Upper Cimanuk, West Java",
+    "category": "Watershed Management",
+    "status": "Published",
+    "description": "Exploring vegetation, rainfall and spatial priorities for watershed management under uncertainty.",
+    "methods": [
+      "HydroBASINS & MERIT Hydro",
+      "MapBiomas Indonesia",
+      "Landsat 8 & CHIRPS",
+      "Spatial MCDA",
+      "Scenario sensitivity"
+    ],
+    "cover": "assets/garut/cover.webp",
+    "findings": [
+      "52.04 km² selected by at least three of four core scenarios.",
+      "17.17 km² selected in all four scenarios.",
+      "Mapped forest area increased while seasonal vegetation signals weakened amid very different rainfall conditions."
+    ],
+    "question": "Where do management priorities remain consistent across different decision assumptions?",
+    "coordinates": [
+      -7.19,
+      107.96
+    ],
+    "studyData": "data/garut/study.json",
+    "studyUrl": "study.html?id=garut-watershed",
+    "limitations": "Exploratory relative screening, not a validated risk or restoration prescription.",
+    "sources": [
+      "HydroBASINS; NASA SRTM; MERIT Hydro; MapBiomas Indonesia Collection 4; Landsat 8 Collection 2; CHIRPS"
+    ]
   },
   {
     "id": "jakarta-heat",

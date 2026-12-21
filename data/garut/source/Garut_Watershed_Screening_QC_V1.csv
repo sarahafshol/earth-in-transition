@@ -1,0 +1,2 @@
+system:index,partition_error_km2,spectral_coverage_pct,spectral_status,structural_coverage_pct,structural_status,subbasin_attention_error_pct,subbasin_count,subbasin_domain_error_pct,union_error_km2,.geo
+0,6.821210263296962E-13,93.99435346849772,PASS,99.91504356066173,PASS,2.6511904306611027E-4,10,0.002596409151488084,2.842170943040401E-14,"{""type"":""MultiPoint"",""coordinates"":[]}"
