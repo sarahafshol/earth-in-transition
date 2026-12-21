@@ -1,0 +1,2 @@
+system:index,coverage_pct,domain_error_km2,matrix_records,max_column_error_km2,max_row_error_km2,status,tolerance_km2,.geo
+0,99.99999999999186,1.2255441106390208E-10,36,6.10214101470774E-11,6.107825356593821E-11,PASS,0.01,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,2 @@
+system:index,baseline_years,complete_focus_months,complete_focus_years,complete_seasons,expected_seasons,minimum_coverage_pct,status,.geo
+0,30,18,3,36,36,100.0,PASS,"{""type"":""MultiPoint"",""coordinates"":[]}"

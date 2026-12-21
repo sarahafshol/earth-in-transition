@@ -1,0 +1,230 @@
+{
+  "input": [
+    {
+      "filename": "Garut_01_Terrain_Hydrology.tif",
+      "sha256": "46d8fdf32306964ab4ea097bdb84ebd8bbd3b4f04d9b88e90d9232b0f30b1f2b",
+      "crs": "EPSG:32748",
+      "size": [
+        585,
+        768
+      ],
+      "grid": [
+        798930.0,
+        90.0,
+        0.0,
+        9248950.0,
+        0.0,
+        -90.0
+      ],
+      "bands": [
+        {
+          "name": "elevation_m",
+          "nodata": -9999.0
+        },
+        {
+          "name": "slope_deg",
+          "nodata": -9999.0
+        },
+        {
+          "name": "slope_pct",
+          "nodata": -9999.0
+        },
+        {
+          "name": "hand_m",
+          "nodata": -9999.0
+        },
+        {
+          "name": "upstream_area_km2",
+          "nodata": -9999.0
+        }
+      ]
+    },
+    {
+      "filename": "Garut_02_Land_Cover_Dynamics.tif",
+      "sha256": "0427e7d58d784bb3e9740ded821912f747b2cbcbd070b7697e9b3215943314b0",
+      "crs": "EPSG:32748",
+      "size": [
+        1753,
+        2303
+      ],
+      "grid": [
+        798960.0,
+        30.0,
+        0.0,
+        9248920.0,
+        0.0,
+        -30.0
+      ],
+      "bands": [
+        {
+          "name": "label_2016",
+          "nodata": -32768.0
+        },
+        {
+          "name": "label_2024",
+          "nodata": -32768.0
+        },
+        {
+          "name": "transition",
+          "nodata": -32768.0
+        },
+        {
+          "name": "change_flag",
+          "nodata": -32768.0
+        }
+      ]
+    },
+    {
+      "filename": "Garut_03_Vegetation_and_RGB.tif",
+      "sha256": "943bad3c632419f9641a6ab8b5ab17fa3ea4173731539a6d99d9e2e6412cb371",
+      "crs": "EPSG:32748",
+      "size": [
+        1753,
+        2303
+      ],
+      "grid": [
+        798960.0,
+        30.0,
+        0.0,
+        9248920.0,
+        0.0,
+        -30.0
+      ],
+      "bands": [
+        {
+          "name": "d_ndvi_16_24",
+          "nodata": -32768.0
+        },
+        {
+          "name": "d_ndvi_24_26",
+          "nodata": -32768.0
+        },
+        {
+          "name": "d_ndvi_16_26",
+          "nodata": -32768.0
+        },
+        {
+          "name": "d_ndmi_16_26",
+          "nodata": -32768.0
+        },
+        {
+          "name": "d_nbr_16_26",
+          "nodata": -32768.0
+        },
+        {
+          "name": "rgb2026_red",
+          "nodata": -32768.0
+        },
+        {
+          "name": "rgb2026_green",
+          "nodata": -32768.0
+        },
+        {
+          "name": "rgb2026_blue",
+          "nodata": -32768.0
+        }
+      ]
+    },
+    {
+      "filename": "Garut_04_Management_Priorities.tif",
+      "sha256": "1e51d4e70ca97416e40a3aec50a7537207eac2367312da1aaa903dd0b2c84c36",
+      "crs": "EPSG:32748",
+      "size": [
+        585,
+        768
+      ],
+      "grid": [
+        798930.0,
+        90.0,
+        0.0,
+        9248950.0,
+        0.0,
+        -90.0
+      ],
+      "bands": [
+        {
+          "name": "screen_class",
+          "nodata": -9999.0
+        },
+        {
+          "name": "structural_domain",
+          "nodata": -9999.0
+        },
+        {
+          "name": "spectral_domain",
+          "nodata": -9999.0
+        },
+        {
+          "name": "spectral_signal",
+          "nodata": -9999.0
+        },
+        {
+          "name": "priority_score",
+          "nodata": -9999.0
+        },
+        {
+          "name": "priority_class",
+          "nodata": -9999.0
+        },
+        {
+          "name": "agreement_count",
+          "nodata": -9999.0
+        },
+        {
+          "name": "majority",
+          "nodata": -9999.0
+        },
+        {
+          "name": "unanimous",
+          "nodata": -9999.0
+        },
+        {
+          "name": "baseline_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "hillslope_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "hydrology_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "land_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "strict_baseline_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "spectral_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "observed_baseline_high",
+          "nodata": -9999.0
+        },
+        {
+          "name": "spectral_observed",
+          "nodata": -9999.0
+        }
+      ]
+    }
+  ],
+  "display_crs": "EPSG:3857",
+  "bounds": [
+    [
+      -7.414790418097379,
+      107.70111371497124
+    ],
+    [
+      -6.781109438095194,
+      108.18752878396525
+    ]
+  ],
+  "width": 1143,
+  "height": 1500,
+  "display_note": "All maps reprojected with nearest neighbour from supplied GEE GeoTIFFs and clipped to the supplied watershed for display; peripheral zero/NaN artifacts were excluded. Numerical statistics are source CSV, not display pixels."
+}

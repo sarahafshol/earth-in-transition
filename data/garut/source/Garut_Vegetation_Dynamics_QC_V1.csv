@@ -1,0 +1,2 @@
+system:index,common_3_coverage_pct,common_5_coverage_pct,max_closure_error,status,trajectory_area_error_km2,trajectory_groups,.geo
+0,94.11939910540113,57.18007120308166,0.0,PASS,3.658442437881604E-10,4,"{""type"":""MultiPoint"",""coordinates"":[]}"

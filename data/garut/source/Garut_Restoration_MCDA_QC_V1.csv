@@ -1,0 +1,2 @@
+system:index,context_error_km2,higher_threshold,maximum_score,median_threshold,minimum_score,partition_error_km2,scored_coverage_pct,status,subbasin_count,subbasin_error_pct,.geo
+0,0.0,0.6301569690141157,1.0,0.576105841463107,0.2906593978404999,2.842170943040401E-14,100.0,PASS,10,4.5266804650300905E-4,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,629 @@
+[
+  {
+    "id": "landscape",
+    "title": "Landsat landscape \u00b7 2026",
+    "overlay": "assets/garut/landscape.webp",
+    "plate": "assets/garut/landscape.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2 surface reflectance",
+    "description": "June\u2013November 2026 median true-colour composite; reflectance stretched for display.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "terrain",
+    "title": "Elevation & relief",
+    "overlay": "assets/garut/terrain.webp",
+    "plate": "assets/garut/terrain.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "NASA SRTM; HydroBASINS",
+    "description": "90 m terrain characterization; shaded relief enriches the elevation colour scale.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a8c4a0",
+        "#708e69",
+        "#a49777",
+        "#d8ccb5",
+        "#f3eee0"
+      ],
+      "min": "42 m",
+      "max": "2,735 m",
+      "label": "Elevation (shaded)"
+    }
+  },
+  {
+    "id": "slope",
+    "title": "Slope gradient",
+    "overlay": "assets/garut/slope.webp",
+    "plate": "assets/garut/slope.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Below 15%",
+        "color": "#a9c5ae"
+      },
+      {
+        "label": "15\u201325%",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "25\u201340%",
+        "color": "#d99a43"
+      },
+      {
+        "label": "\u226540%",
+        "color": "#a63d36"
+      }
+    ],
+    "source": "SRTM; terrain derivative",
+    "description": "Mean slope gradient in the 90 m terrain grid; thresholds used for management screening, not measured erosion.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "land-2016",
+    "title": "Land cover \u00b7 2016",
+    "overlay": "assets/garut/land-2016.webp",
+    "plate": "assets/garut/land-2016.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Water",
+        "color": "#419bdf"
+      },
+      {
+        "label": "Forest",
+        "color": "#397d49"
+      },
+      {
+        "label": "Other natural vegetation",
+        "color": "#88b053"
+      },
+      {
+        "label": "Agriculture",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "Built-up",
+        "color": "#c4281b"
+      },
+      {
+        "label": "Other non-vegetation",
+        "color": "#a59b8f"
+      }
+    ],
+    "source": "MapBiomas Indonesia Collection 4",
+    "description": "Six harmonized classes; jointly mapped domain, 30 m. Not independent ground truth.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "land-2024",
+    "title": "Land cover \u00b7 2024",
+    "overlay": "assets/garut/land-2024.webp",
+    "plate": "assets/garut/land-2024.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Water",
+        "color": "#419bdf"
+      },
+      {
+        "label": "Forest",
+        "color": "#397d49"
+      },
+      {
+        "label": "Other natural vegetation",
+        "color": "#88b053"
+      },
+      {
+        "label": "Agriculture",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "Built-up",
+        "color": "#c4281b"
+      },
+      {
+        "label": "Other non-vegetation",
+        "color": "#a59b8f"
+      }
+    ],
+    "source": "MapBiomas Indonesia Collection 4",
+    "description": "Six harmonized classes; jointly mapped domain, 30 m. Not independent ground truth.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "forest-trajectory",
+    "title": "Mapped forest trajectories",
+    "overlay": "assets/garut/forest-trajectory.webp",
+    "plate": "assets/garut/forest-trajectory.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Non-forest at both endpoints",
+        "color": "#e0dfd4"
+      },
+      {
+        "label": "Mapped forest gain",
+        "color": "#75ae67"
+      },
+      {
+        "label": "Mapped forest loss",
+        "color": "#b74936"
+      },
+      {
+        "label": "Forest at both endpoints",
+        "color": "#285c42"
+      }
+    ],
+    "source": "MapBiomas Indonesia Collection 4",
+    "description": "2016\u20132024 endpoint labels; gain/loss does not verify restoration or deforestation.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "ndvi-16-24",
+    "title": "\u0394 NDVI \u00b7 2016\u20132024",
+    "overlay": "assets/garut/ndvi-16-24.webp",
+    "plate": "assets/garut/ndvi-16-24.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2",
+    "description": "Paired pixel changes; common three-year observation domain, minimum three valid days. Values beyond the display range are saturated; climate and phenology remain confounders.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a50026",
+        "#f46d43",
+        "#ffffbf",
+        "#66bd63",
+        "#006837"
+      ],
+      "min": "\u22120.30",
+      "max": "+0.30",
+      "label": "Index difference (0 at centre)"
+    }
+  },
+  {
+    "id": "ndvi-24-26",
+    "title": "\u0394 NDVI \u00b7 2024\u20132026",
+    "overlay": "assets/garut/ndvi-24-26.webp",
+    "plate": "assets/garut/ndvi-24-26.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2",
+    "description": "Paired pixel changes; common three-year observation domain, minimum three valid days. Values beyond the display range are saturated; climate and phenology remain confounders.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a50026",
+        "#f46d43",
+        "#ffffbf",
+        "#66bd63",
+        "#006837"
+      ],
+      "min": "\u22120.30",
+      "max": "+0.30",
+      "label": "Index difference (0 at centre)"
+    }
+  },
+  {
+    "id": "ndvi-16-26",
+    "title": "\u0394 NDVI \u00b7 2016\u20132026",
+    "overlay": "assets/garut/ndvi-16-26.webp",
+    "plate": "assets/garut/ndvi-16-26.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2",
+    "description": "Paired pixel changes; common three-year observation domain, minimum three valid days. Values beyond the display range are saturated; climate and phenology remain confounders.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a50026",
+        "#f46d43",
+        "#ffffbf",
+        "#66bd63",
+        "#006837"
+      ],
+      "min": "\u22120.30",
+      "max": "+0.30",
+      "label": "Index difference (0 at centre)"
+    }
+  },
+  {
+    "id": "ndmi-16-26",
+    "title": "\u0394 NDMI \u00b7 2016\u20132026",
+    "overlay": "assets/garut/ndmi-16-26.webp",
+    "plate": "assets/garut/ndmi-16-26.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2",
+    "description": "Paired pixel changes; common three-year observation domain, minimum three valid days. Values beyond the display range are saturated; climate and phenology remain confounders.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a50026",
+        "#f46d43",
+        "#ffffbf",
+        "#66bd63",
+        "#006837"
+      ],
+      "min": "\u22120.30",
+      "max": "+0.30",
+      "label": "Index difference (0 at centre)"
+    }
+  },
+  {
+    "id": "nbr-16-26",
+    "title": "\u0394 NBR \u00b7 2016\u20132026",
+    "overlay": "assets/garut/nbr-16-26.webp",
+    "plate": "assets/garut/nbr-16-26.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [],
+    "source": "Landsat 8 Collection 2",
+    "description": "Paired pixel changes; common three-year observation domain, minimum three valid days. Values beyond the display range are saturated; climate and phenology remain confounders.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids.",
+    "gradient": {
+      "colors": [
+        "#a50026",
+        "#f46d43",
+        "#ffffbf",
+        "#66bd63",
+        "#006837"
+      ],
+      "min": "\u22120.30",
+      "max": "+0.30",
+      "label": "Index difference (0 at centre)"
+    }
+  },
+  {
+    "id": "screening",
+    "title": "Structural attention areas",
+    "overlay": "assets/garut/screening.webp",
+    "plate": "assets/garut/screening.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Neither structural flag",
+        "color": "#d9e1d4"
+      },
+      {
+        "label": "Hillslope attention",
+        "color": "#d99a43"
+      },
+      {
+        "label": "Riparian attention",
+        "color": "#498da9"
+      },
+      {
+        "label": "Both",
+        "color": "#9c3d36"
+      }
+    ],
+    "source": "SRTM; MERIT Hydro; MapBiomas",
+    "description": "90 m rule-based screening; neither flag does not imply absence of management need.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "priority",
+    "title": "Baseline relative priority",
+    "overlay": "assets/garut/priority.webp",
+    "plate": "assets/garut/priority.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "Lower",
+        "color": "#a9c5ae"
+      },
+      {
+        "label": "Moderate",
+        "color": "#dfc35a"
+      },
+      {
+        "label": "Higher",
+        "color": "#b74936"
+      }
+    ],
+    "source": "Spatial MCDA",
+    "description": "Equal weights; percentile-based relative priority within screened candidates only, not a validated rehabilitation prescription.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "agreement",
+    "title": "Decision agreement",
+    "overlay": "assets/garut/agreement.webp",
+    "plate": "assets/garut/agreement.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "0/4 scenarios selected",
+        "color": "#aab3a7"
+      },
+      {
+        "label": "1/4 scenarios selected",
+        "color": "#fee08b"
+      },
+      {
+        "label": "2/4 scenarios selected",
+        "color": "#fdae61"
+      },
+      {
+        "label": "3/4 scenarios selected",
+        "color": "#f46d43"
+      },
+      {
+        "label": "4/4 scenarios selected",
+        "color": "#a50026"
+      }
+    ],
+    "source": "Spatial MCDA scenario analysis",
+    "description": "Number of four core weighting scenarios selecting each candidate pixel; not a probability or validation measure.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "s0",
+    "title": "S0 \u00b7 Balanced",
+    "overlay": "assets/garut/s0.webp",
+    "plate": "assets/garut/s0.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "Not selected within candidate",
+        "color": "#a9b9a7"
+      },
+      {
+        "label": "Selected at scenario P75",
+        "color": "#b74936"
+      }
+    ],
+    "source": "Spatial MCDA",
+    "description": "Scenario-specific percentile threshold selects roughly one quarter of the same candidate domain.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "s1",
+    "title": "S1 \u00b7 Hillslope conservation",
+    "overlay": "assets/garut/s1.webp",
+    "plate": "assets/garut/s1.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "Not selected within candidate",
+        "color": "#a9b9a7"
+      },
+      {
+        "label": "Selected at scenario P75",
+        "color": "#b74936"
+      }
+    ],
+    "source": "Spatial MCDA",
+    "description": "Scenario-specific percentile threshold selects roughly one quarter of the same candidate domain.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "s2",
+    "title": "S2 \u00b7 Riparian management",
+    "overlay": "assets/garut/s2.webp",
+    "plate": "assets/garut/s2.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "Not selected within candidate",
+        "color": "#a9b9a7"
+      },
+      {
+        "label": "Selected at scenario P75",
+        "color": "#b74936"
+      }
+    ],
+    "source": "Spatial MCDA",
+    "description": "Scenario-specific percentile threshold selects roughly one quarter of the same candidate domain.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  },
+  {
+    "id": "s3",
+    "title": "S3 \u00b7 Land management",
+    "overlay": "assets/garut/s3.webp",
+    "plate": "assets/garut/s3.webp",
+    "bounds": [
+      [
+        -7.414790418097379,
+        107.70111371497124
+      ],
+      [
+        -6.781109438095194,
+        108.18752878396525
+      ]
+    ],
+    "legend": [
+      {
+        "label": "Outside candidate area",
+        "color": "#e2e5da"
+      },
+      {
+        "label": "Not selected within candidate",
+        "color": "#a9b9a7"
+      },
+      {
+        "label": "Selected at scenario P75",
+        "color": "#b74936"
+      }
+    ],
+    "source": "Spatial MCDA",
+    "description": "Scenario-specific percentile threshold selects roughly one quarter of the same candidate domain.",
+    "displayNote": "Display-only reprojection to EPSG:3857; reported statistics use original analytical grids."
+  }
+]
