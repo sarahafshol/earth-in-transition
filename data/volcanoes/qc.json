@@ -1,0 +1,76 @@
+{
+  "gvp_version": "5.4.1",
+  "gvp_release": "2026-11-15",
+  "sources": [
+    {
+      "period": "Holocene",
+      "filename": "GVP_Volcano_List_Holocene_202612220706.xls",
+      "source_title": [
+        "Global Volcanism Program - Volcanoes of the World 5.4.1",
+        "Primary Names of Holocene Volcanoes",
+        "Downloaded on 22 Dec 2026 at 07:06 AM"
+      ],
+      "sha256": "f83fa16e77f8f8ca51d624a9a8de4f0dec6f3f69d4dc97e1d10db1cbe27ad3b1",
+      "global_rows": 1209,
+      "indonesia_rows": 101,
+      "xml_less_than_escapes": 255,
+      "missing_elevation": 0,
+      "missing_last_eruption": 0,
+      "missing_rock_type": 0
+    },
+    {
+      "period": "Pleistocene",
+      "filename": "GVP_Volcano_List_Pleistocene_202612220708.xls",
+      "source_title": [
+        "Global Volcanism Program - Volcanoes of the World 5.4.1",
+        "Primary Names of Pleistocene Volcanoes",
+        "Downloaded on 22 Dec 2026 at 07:08 AM"
+      ],
+      "sha256": "d4d8a97994339a2613c543e4dab9d3d4f73c2cfdd2fbe8464efdbecae3325c7f",
+      "global_rows": 1457,
+      "indonesia_rows": 118,
+      "xml_less_than_escapes": 163,
+      "missing_elevation": 7,
+      "missing_last_eruption": 118,
+      "missing_rock_type": 87
+    }
+  ],
+  "counts": {
+    "Holocene": 101,
+    "Pleistocene": 118,
+    "Geoheritage": 11
+  },
+  "unique_gvp_ids": 219,
+  "coordinates_present": 230,
+  "duplicate_gvp_coordinates": 0,
+  "gvp_region_counts": {
+    "Sunda Volcanic Arc": 171,
+    "Inner Banda Volcanic Arc": 7,
+    "Sangihe Volcanic Arc": 22,
+    "Halmahera Volcanic Arc": 19
+  },
+  "landform_counts": {
+    "Composite": 165,
+    "Caldera": 11,
+    "Cluster": 7,
+    "Minor (Basaltic)": 1,
+    "Minor": 9,
+    "Minor (Silicic)": 1,
+    "Unknown": 24,
+    "Shield": 1
+  },
+  "holocene_evidence_counts": {
+    "Eruption Observed": 73,
+    "Evidence Credible": 17,
+    "Unrest / Holocene": 5,
+    "Evidence Uncertain": 4,
+    "Eruption Dated": 2
+  },
+  "excluded_geoheritage": [
+    {
+      "name": "Endapan Gunungapi Danau Talang",
+      "reason": "Published source coordinate says north latitude although locality Solok is south of the equator; excluded pending coordinate verification.",
+      "source_url": "https://geologi.esdm.go.id/geoheritage/pages/site/endapan-gunungapi-danau-talang"
+    }
+  ]
+}

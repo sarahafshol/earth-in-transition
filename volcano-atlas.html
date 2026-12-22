@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An atlas of Indonesia's Holocene and Pleistocene volcanoes and selected ancient volcanic geoheritage.">
+<title>A Volcanic Archipelago — Earth in Transition</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="volcano-atlas.css">
+<script defer src="assets/vendor/leaflet/leaflet.min.js"></script><script defer src="map-base.js"></script><script defer src="volcano-atlas.js"></script>
+</head>
+<body class="editorial-home volcanic-page">
+<header><a class="brand" href="index.html">EARTH IN TRANSITION<span class="brand-sub">An atlas by Sarah Afsholnissa</span></a><nav aria-label="Main navigation"><a href="index.html#research">Spatial studies</a><a href="index.html#thematic-atlas" aria-current="page">Thematic atlas</a><a href="index.html#about">About</a></nav></header>
+<main>
+<section class="volcanic-hero">
+<div><a class="back-link" href="index.html#thematic-atlas">← Thematic atlas</a><p class="kicker">Geology · Indonesia · Deep time</p><h1>A volcanic<br><em>archipelago.</em></h1><p class="volcanic-lead">Indonesia’s volcanic story is written in more than the mountains we see today. From familiar summits to quiet calderas and ancient rock exposures, this map follows traces of volcanism across the islands and through geological time.</p><a class="primary-link" href="#explore">Explore the atlas ↓</a></div>
+<figure><img src="assets/volcanoes/cover.webp" alt="Map showing Holocene and Pleistocene volcano catalogue points across Indonesia and selected volcanic heritage sites"><figcaption>Smithsonian GVP 5.4.1 · Badan Geologi</figcaption></figure>
+</section>
+<div class="volcanic-counts">
+<div><i class="vol-key holocene"></i><strong>101</strong><span>Holocene catalogue entries</span></div>
+<div><i class="vol-key pleistocene"></i><strong>118</strong><span>Pleistocene catalogue entries</span></div>
+<div><i class="vol-key geoheritage"></i><strong>11</strong><span>Selected heritage sites</span></div>
+</div>
+<section id="explore">
+<div class="section-title"><div><h2>Follow the volcanic arcs</h2></div><p>Look for a familiar name, compare geological periods, or explore the older volcanic landscapes that remain visible today.</p></div>
+<div class="vol-controls">
+<fieldset><legend>Map layers</legend><div class="vol-layers">
+<label><input type="checkbox" value="Holocene" checked disabled data-period><i class="vol-key holocene"></i>Holocene</label>
+<label><input type="checkbox" value="Pleistocene" checked disabled data-period><i class="vol-key pleistocene"></i>Pleistocene</label>
+<label><input type="checkbox" value="Geoheritage" checked disabled data-period><i class="vol-key geoheritage"></i>Geoheritage</label>
+</div></fieldset>
+<div><label for="vol-search">Search the inventory</label><input type="search" id="vol-search" placeholder="e.g. Merapi, Nglanggeran" disabled></div>
+<div><label for="vol-region">GVP volcanic arc</label><select id="vol-region" disabled><option value="">All arcs and sites</option></select></div>
+<div><label for="vol-type">Feature type</label><select id="vol-type" disabled><option value="">All types</option></select></div>
+<button id="vol-reset" type="button" disabled>Reset ↺</button>
+</div>
+<p id="vol-status" role="status" aria-live="polite">Loading volcano inventory…</p>
+<div class="vol-map-shell">
+<div class="vol-map-col"><div id="vol-map" hidden aria-label="Interactive map of Indonesian volcanoes and selected geological heritage sites"></div><figure id="vol-fallback"><img src="assets/volcanoes/cover.webp" alt="Static national volcano inventory map"><figcaption>Static overview while the interactive map loads.</figcaption></figure><div class="vol-map-legend"><span><i class="vol-key holocene"></i> Holocene</span><span><i class="vol-key pleistocene"></i> Pleistocene</span><span><i class="vol-key geoheritage"></i> Selected geoheritage</span></div></div>
+<div class="vol-side"><div id="vol-detail" class="vol-detail" aria-live="polite"><p class="kicker">Explore a place</p><h3>Select a point</h3><p>Choose a marker or a name in the list. Source information will appear here.</p></div><div class="vol-list-head"><h3>Matching places</h3><span id="vol-count">—</span></div><div id="vol-list" class="vol-list" aria-label="Filtered volcano and geoheritage records" tabindex="0"></div></div>
+</div>
+<p class="vol-note">Catalogue and site points show reported locations, not lava-flow extents, crater boundaries, or hazard zones. Offshore entries are retained. Map context: Natural Earth, generalized geography.</p>
+</section>
+<section class="vol-time">
+<div class="section-title"><div><h2>What does ancient mean?</h2></div><p>Age and activity are not the same thing. The catalogue uses geological periods; the heritage sites tell a different part of the story.</p></div>
+<div class="vol-time-grid">
+<div><i class="vol-key holocene"></i><h3>Holocene</h3><p class="vol-age">About 11,700 years ago to today</p><p>Volcanoes associated with evidence of Holocene activity in the GVP catalogue. The quality of evidence varies. An entry does not tell us whether a volcano is erupting now.</p></div>
+<div><i class="vol-key pleistocene"></i><h3>Pleistocene</h3><p class="vol-age">About 2.58 million to 11,700 years ago</p><p>Older volcano catalogue entries. This inventory is preliminary; it is not a complete list of extinct volcanoes, and missing eruption information must stay unknown.</p></div>
+<div><i class="vol-key geoheritage"></i><h3>Volcanic heritage</h3><p class="vol-age">Different geological ages</p><p>Selected remnants, rock exposures and volcanic landforms described by Badan Geologi. Some are older than the Pleistocene. They are sites of interest rather than necessarily separate volcanoes.</p></div>
+</div>
+<div class="vol-feature"><div><p class="kicker">Beyond the familiar mountain</p><h3>What remains when a volcano changes?</h3><p>An eruption, a collapse or millions of years of erosion can leave very different shapes. A volcanic landscape need not look like a cone.</p></div>
+<div class="vol-diagrams"><figure><img src="assets/volcanoes/composite.webp" alt="Conceptual profile of a steep stratovolcano with alternating layers and a central vent"><figcaption><strong>Composite volcano</strong> Steep-sided cone built by successive layers of erupted material.</figcaption></figure><figure><img src="assets/volcanoes/caldera.webp" alt="Conceptual profile showing a broad depression and remnant rims after subsidence"><figcaption><strong>Caldera</strong> Large depression formed when part of a volcanic system collapses.</figcaption></figure><figure><img src="assets/volcanoes/remnant.webp" alt="Conceptual profile of eroded volcanic rock ridges and exposed layered deposits"><figcaption><strong>Ancient volcanic remnant</strong> Resistant rock or deposits exposed as the surrounding landscape erodes.</figcaption></figure></div><p class="vol-note">Conceptual illustrations, not measured profiles or a required sequence of volcanic evolution.</p></div>
+<div class="vol-story"><div><p class="kicker">A closer look · Yogyakarta</p><h3>Finding a volcano in the rocks.</h3></div><div><p>Nglanggeran preserves an older volcanic landscape in Gunungkidul. Elsewhere, deposits and exposed volcanic rock tell stories that a map of present-day volcanoes alone would miss. These places give the island's volcanic history another dimension.</p><button type="button" id="vol-heritage" disabled>Find Nglanggeran on the map ↗</button></div></div>
+</section>
+<section class="vol-method" id="method"><div class="section-title"><div><h2>How the atlas was made</h2></div><p>An inventory map, built from published geological records rather than a new volcano detection or hazard model.</p></div>
+<div class="vol-method-grid"><div><h3>From catalogue to map</h3><ol><li>Extracted records with the country field exactly equal to Indonesia from the two Smithsonian spreadsheets (version 5.4.1, 15 November 2026; downloaded 22 December 2026).</li><li>Preserved unique volcano numbers, source coordinates, landform, eruption evidence, elevation, rock type and missing fields. Repeated names are not merged.</li><li>Added 11 individually sourced Badan Geologi sites as a separate layer; checked coordinate plausibility against province geography. One candidate was excluded because of an apparent latitude sign inconsistency.</li><li>Checked counts, IDs, coordinate presence and duplicate GVP point locations. These are consistency checks, not field verification.</li></ol></div><div><h3>Inventory checks</h3><dl><div><dt>GVP Indonesia records</dt><dd>219</dd></div><div><dt>Unique GVP IDs</dt><dd>219 / 219</dd></div><div><dt>All mapped records with coordinates</dt><dd>230 / 230</dd></div><div><dt>Duplicate GVP coordinates</dt><dd>0</dd></div><div><dt>Heritage sites</dt><dd>11 selected</dd></div></dl><p class="vol-note">The heritage selection is geographically uneven and not exhaustive. The point catalogue is not an inventory of all Indonesian volcanoes or their current status.</p></div></div>
+<div class="vol-caution"><h3>Not a hazard or alert map</h3><p>Geological periods do not classify volcanoes as safe, active or extinct. The atlas does not depict disaster risk, exclusion zones, evacuation routes or real-time volcanic conditions. For official Indonesian warnings and volcanic activity, consult <a href="https://magma.esdm.go.id/" target="_blank" rel="noopener">MAGMA Indonesia / PVMBG</a>.</p></div>
+<h3>Data &amp; attribution</h3><p>Global Volcanism Program, 2026. <em>Volcanoes of the World</em> (v. 5.4.1; E. Venzke, ed.), Smithsonian Institution. <a href="https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4" target="_blank" rel="noopener">Version DOI</a> · <a href="https://volcano.si.edu/volcanolist_holocene.cfm" target="_blank" rel="noopener">Holocene list</a> · <a href="https://volcano.si.edu/volcanolist_pleistocene.cfm" target="_blank" rel="noopener">Pleistocene list</a> · <a href="https://volcano.si.edu/gvp_termsofuse.cfm" target="_blank" rel="noopener">Terms of use</a>. Heritage site descriptions are paraphrased from Badan Geologi / Geoheritage; each record links to its source page. Reference geography: Natural Earth. Original conceptual illustrations and map design: Earth in Transition.</p>
+<div class="vol-downloads"><a href="data/volcanoes/gvp-indonesia.csv" download>GVP inventory CSV ↓</a><a href="data/volcanoes/geoheritage.csv" download>Heritage sites CSV ↓</a><a href="data/volcanoes/volcanic-points.geojson" download>All points GeoJSON ↓</a><a href="data/volcanoes/qc.json" download>Quality checks JSON ↓</a></div>
+</section>
+</main><footer><div>EARTH IN TRANSITION <span>© 2026 Sarah Afsholnissa</span></div><a href="index.html#thematic-atlas">Back to the thematic atlas ↗</a></footer>
+</body></html>
