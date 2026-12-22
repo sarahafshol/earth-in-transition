@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="An educational atlas of modeled active crustal fault sources in and around Indonesia, using PuSGeN / GEM v2017.1.0.">
+<title>Beneath Our Feet — Earth in Transition</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="fault-atlas.css">
+<script defer src="assets/vendor/leaflet/leaflet.min.js"></script><script defer src="map-base.js"></script><script defer src="fault-atlas.js"></script>
+</head>
+<body class="editorial-home fault-page">
+<header><a class="brand" href="index.html">EARTH IN TRANSITION<span class="brand-sub">An atlas by Sarah Afsholnissa</span></a><nav aria-label="Main navigation"><a href="index.html#research">Spatial studies</a><a href="index.html#thematic-atlas" aria-current="page">Thematic atlas</a><a href="index.html#about">About</a></nav></header>
+<main>
+<section class="fault-hero">
+<div><a class="back-link" href="index.html#thematic-atlas">← Thematic atlas</a><p class="kicker">Geology · Indonesia</p><h1>Beneath<br>our <em>feet.</em></h1></div>
+<div class="fault-intro"><h2>An atlas of Indonesia's modeled active faults</h2><p>The landscapes we know sit above a moving Earth. I wanted to look beneath the familiar outlines of the islands, and make the ways faults move easier to understand.</p><p class="fault-source-line">PuSGeN / GEM · Indonesia seismic source model v2017.1.0</p><a class="primary-link" href="#explore">Explore the map <span aria-hidden="true">↓</span></a></div>
+</section>
+<section id="explore" class="fault-explore">
+<div class="section-title"><div><h2>Where faults are mapped</h2></div><p>Explore the crustal fault sources represented in the model. Lines show model geometry, including sources in nearby seas and countries, rather than a complete inventory of today's active faults.</p></div>
+<div class="fault-counts" aria-label="Counts of modeled crustal sources by mechanism">
+<div><span class="fault-swatch strike-slip"></span><strong>146</strong><span>Strike-slip</span><small>58.2% of crustal sources</small></div>
+<div><span class="fault-swatch reverse"></span><strong>83</strong><span>Reverse / thrust</span><small>33.1% of crustal sources</small></div>
+<div><span class="fault-swatch normal"></span><strong>22</strong><span>Normal</span><small>8.8% of crustal sources</small></div>
+</div>
+<div class="fault-toolbar">
+<fieldset id="fault-types"><legend>Mechanism</legend><label><input type="checkbox" value="strike-slip" checked><i class="fault-swatch strike-slip"></i>Strike-slip</label><label><input type="checkbox" value="reverse" checked><i class="fault-swatch reverse"></i>Reverse / thrust</label><label><input type="checkbox" value="normal" checked><i class="fault-swatch normal"></i>Normal</label></fieldset>
+<div class="fault-control"><label for="fault-group">Crustal model group</label><select id="fault-group"><option value="all">All groups</option></select></div>
+<div class="fault-control search-control"><label for="fault-search">Search by source name or code</label><input id="fault-search" type="search" placeholder="e.g. Lembang, Opak, Palu" autocomplete="off"></div>
+</div>
+<div class="fault-extra"><label><input id="fault-subduction" type="checkbox"> <i class="fault-swatch subduction"></i> Show modeled subduction upper edges (13)</label><div><button id="fault-fit" class="light-button" type="button">Fit visible sources</button><button id="fault-reset" class="light-button" type="button">Reset filters</button></div></div>
+<p id="fault-status" class="map-status" role="status" aria-live="polite">Loading model geometry…</p>
+<div class="fault-map-frame">
+<div class="fault-map-pane"><div id="fault-map" role="region" aria-label="Interactive map of modeled fault sources"></div><figure id="fault-fallback"><img src="assets/faults/cover.webp" alt="National view of 251 modeled crustal fault sources, colored by movement mechanism"><figcaption>Static model overview. Interactive map is not available until data and scripts load.</figcaption></figure></div>
+<div class="fault-side"><div id="fault-detail" class="source-detail" aria-live="polite"><p class="kicker">Source explorer</p><h3>Select a fault line</h3><p>Click a line on the map or select a name below to view model parameters.</p></div><div class="source-list-title"><h3>Model sources</h3><span id="fault-list-count"></span></div><div id="fault-list" class="fault-list" role="list" aria-label="Matching model sources"></div></div>
+</div>
+<div class="fault-map-note"><span>Generalized reference geography: Natural Earth. No local fault-position or safe-distance assessment.</span><a href="assets/faults/cover.webp" download>Download overview map ↓</a></div>
+</section>
+<section class="fault-mechanics" id="mechanics">
+<div class="section-title"><div><h2>Three ways the ground moves</h2></div><p>These simplified drawings show idealized relative movement. Real faults can combine mechanisms or change along their length.</p></div>
+<div class="mechanism-grid">
+<article><img src="assets/faults/strike-slip.webp" alt="Plan view with two blocks moving in opposite directions parallel to a vertical fault trace"><h3>Strike-slip <em>Sesar geser</em></h3><p>The blocks slide sideways past one another. In this idealized case, motion is predominantly horizontal and parallel to the fault's strike.</p><p class="rake-label"><i class="fault-swatch strike-slip"></i> Model rake 0° · 146 source records</p></article>
+<article><img src="assets/faults/reverse.webp" alt="Cross section with the hanging wall moving upwards relative to the footwall"><h3>Reverse / thrust <em>Sesar naik</em></h3><p>Compression moves the hanging wall up relative to the footwall. A thrust is a low-angle reverse fault.</p><p class="rake-label"><i class="fault-swatch reverse"></i> Model rake +90° · 83 source records</p></article>
+<article><img src="assets/faults/normal.webp" alt="Cross section with the hanging wall moving downwards relative to the footwall"><h3>Normal <em>Sesar turun</em></h3><p>Extension moves the hanging wall down relative to the footwall, as the crust stretches.</p><p class="rake-label"><i class="fault-swatch normal"></i> Model rake −90° · 22 source records</p></article>
+</div>
+<div class="fault-explain"><h3>What about megathrusts?</h3><p>Subduction-interface earthquakes occur where plates meet. The 13 optional dashed lines represent the horizontal projections of the upper edges of modeled subduction sources, not their full fault surfaces, ocean trenches or earthquake forecasts. They are separate from the crustal source count.</p></div>
+</section>
+<section id="method" class="fault-method">
+<div class="section-title"><div><h2>Reading the evidence</h2></div><p>Geology is often uncertain. This is a readable view of a specific seismic-source model, not a new fault survey.</p></div>
+<div class="method-grid">
+<div><h3>How I made the atlas</h3><ol><li>Extracted 251 simple fault sources from the OpenQuake NRML crustal XML; kept IDs and original names.</li><li>Converted the coordinate lists directly to WGS84 GeoJSON lines. Classified the model's three rake values using the specified movement convention.</li><li>Preserved dip and seismogenic depth parameters; calculated geodesic trace length (not rupture length). Kept distinct model records even when names repeat.</li><li>Extracted 13 subduction upper-edge projections into a separate optional layer, with underlying depth values retained.</li></ol></div>
+<div><h3>Internal quality checks</h3><dl class="qc-checks"><div><dt>Archive integrity</dt><dd>PASS</dd></div><div><dt>Unique source IDs</dt><dd>264 / 264</dd></div><div><dt>Valid, simple line geometries</dt><dd>264 / 264</dd></div><div><dt>Complete crustal rake, dip &amp; depth</dt><dd>251 / 251</dd></div><div><dt>Exact duplicate lines within each layer</dt><dd>0</dd></div><div><dt>Mechanism counts reconcile</dt><dd>251 / 251</dd></div></dl><p class="muted">Structural consistency only. No independent field validation.</p></div>
+</div>
+<div class="fault-explain"><h3>What this map cannot tell you</h3><p>The 2017 model is a dated representation for seismic hazard calculations, not an exhaustive or current geological inventory. It includes neighboring offshore and transboundary sources. A mapped or unmapped line, number of model segments, or model depth is not proof of local earthquake risk or safety. No event timing, hazard zones, slip rates, or building-level recommendations are inferred. Consult current official geological and earthquake information for decisions about safety.</p></div>
+<h3>Data &amp; attribution</h3><p>Source: Irsyam et al., Indonesia PSHA input model, adapted for OpenQuake by the Ministry of Public Works and Housing — Indonesia and GEM Foundation, v2017.1.0 (copyright 2023). Derived fault files, source inventory and overview map are made available under <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>. The published version and license are included below; data modifications are recorded in the processing summary. Generalized geography from Natural Earth.</p>
+<div class="data-links">
+<a href="data/faults/crustal-faults.geojson" download>Crustal source GeoJSON ↓</a><a href="data/faults/subduction-top-edges.geojson" download>Subduction upper-edge GeoJSON ↓</a><a href="data/faults/crustal-source-inventory.csv" download>Crustal inventory CSV ↓</a><a href="data/faults/summary.json" download>Processing summary &amp; checksums ↓</a><a href="data/faults/extract-faults.py" download>Reproducible extraction script ↓</a><a href="data/faults/source/Indonesia_Crustal_faults.xml" download>Original crustal XML ↓</a><a href="data/faults/source/Indonesia_Sub.xml" download>Original subduction XML ↓</a><a href="data/faults/source/LICENSE.txt" download>Original data license ↓</a><a href="data/faults/source/MODEL-README.md" download>Original model README ↓</a><a href="https://www.globalquakemodel.org/product/indonesia-hazard" target="_blank" rel="noopener">Official GEM model &amp; version history ↗</a><a href="https://docs.openquake.org/oq-engine/master/manual/underlying-science/seismic-source-models.html" target="_blank" rel="noopener">OpenQuake source geometry documentation ↗</a><a href="https://www.usgs.gov/programs/earthquake-hazards/focal-mechanisms-or-beachballs" target="_blank" rel="noopener">USGS movement mechanism guide ↗</a>
+</div>
+</section>
+</main><footer><div>EARTH IN TRANSITION <span>© 2026 Sarah Afsholnissa</span></div><a href="index.html#thematic-atlas">Return to thematic atlas ↑</a></footer>
+</body></html>

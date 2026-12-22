@@ -1,15 +1,21 @@
-# Earth in Transition — V6
+# Earth in Transition — V7
 Independent geospatial portfolio by Sarah Afsholnissa.
 
 ## Update your existing GitHub / Vercel site
-**Recommended if V5 is already fully working:** use Earth-in-Transition-V6-Update.zip. This is an overlay patch, not a standalone website. Back up your repository (GitHub → Code → Download ZIP), extract the update ZIP, and upload its contents to the repository root with the same subfolder structure. The patch adds/replaces under 100 files; do not upload the ZIP itself. Existing study and vendor assets must remain where they are. Do not rename data/jakarta or assets/jakarta.
+**Recommended:** Earth-in-Transition-V7-Update.zip is an overlay for a working V6. Back up the repository first; extract the update ZIP, then upload its contents (not the ZIP) into the repository root with the same folder structure. Existing study/vendor files stay in place. The V7 update has fewer than 100 files. Do not remove existing Vercel/Git configuration. This release is based on the supplied V6 workspace rather than a live checkout; preserve any newer local changes separately.
 
-**If V5 is incomplete or for a new checkout:** use Earth-in-Transition-V6-Full.zip. Extract all files at the repository root. The full version exceeds GitHub's 100-file browser upload limit, so use a local Git client (recommended) or upload in smaller batches, preserving relative folder paths. Do not delete existing Vercel/Git configuration. This release is based on the supplied V5 workspace, not a live checkout; preserve any newer changes you made separately.
-
-Commit the changes on the deploy branch and wait for Vercel. Verify the four study URLs, homepage filters, study-marker map, Jakarta temperature/vegetation swipe, map-layer selector, city boundary checkbox, city ranking and data downloads. Also test the Academic Research list and homepage at mobile width. Serve over HTTP(S), not file://. Fonts, Leaflet, reference geography and analytical overlays are bundled; no external basemap tile requests are required. Content Studio remains a draft editor for projects.json.
+Commit on the deploy branch and wait for Vercel. Verify the four existing study URLs and homepage, the Thematic Atlas card linking to fault-atlas.html, the new map, filters, source search, fit/reset controls, file downloads and responsive mobile layout. Use HTTP(S), not file://. Fonts, Leaflet, reference geography and data are bundled with V6; no external map tile requests are required.
 
 ## Site structure
-Earth in Transition is the umbrella brand. Spatial Studies includes four original investigations under “Landscapes in transition.” The Thematic Atlas has one clearly labeled work in preparation, Beneath Our Feet (active faults); no thematic map or unseen fault geometry has been fabricated. Academic Research remains separate from the independent portfolio; the list uses open editorial rows, thin dividers and textual links rather than boxed cards.
+Earth in Transition is the main brand. Spatial Studies includes four independent investigations. Thematic Atlas now includes one published educational map, **Beneath Our Feet**, separate from the original analyses and academic research.
+
+## Beneath Our Feet — modeled active faults of Indonesia
+- Source: OpenQuake Indonesia PSHA input model v2017.1.0, developed by PuSGeN, © 2023 Ministry of Public Works and Housing — Indonesia and GEM Foundation. Original authors and terms in data/faults/source/MODEL-README.md and LICENSE.txt. [GEM source](https://www.globalquakemodel.org/product/indonesia-hazard). CC BY-SA 4.0 applies to derived GeoJSON, CSV, map cover and other adapted source data. License and change details included on the page.
+- Parsed 251 simple fault sources; model rake exactly 0° (146 strike-slip), +90° (83 reverse/thrust), −90° (22 normal). No claim that these counts represent the full inventory of active faults or risk. Original names and IDs preserved; display names omit the model suffix. Named model group filters use the source code prefix, not administrative boundaries.
+- Retained dip, modeled upper and lower seismogenic depth, plus WGS84 geodesic polyline length. No slip rates or magnitude estimates inferred. No clipping or simplification. Thirteen subduction upper edges are projected to 2D for map context, not trenches or full rupture surfaces; toggle is off by default and their records are not counted as crustal sources.
+- Archive integrity, unique IDs, geometry validity and simplicity, exact duplicates within each layer, complete relevant fields, reconciliation checked: all pass. Structural checks do not establish geological accuracy. Dated model, including transboundary and offshore sources, unsuitable for location-specific hazard assessment or prediction.
+- Reproduction: from the repository root, run the supplied script with Python 3, GDAL/OGR and pyproj: python data/faults/extract-faults.py /path/to/v2017.1.0.zip --repository . . It writes the extracted files and data hash manifest. Only the original relevant XML, README and license are bundled, not the full 57 MB hazard-model archive.
+- Local reference geography uses the existing Natural Earth layer. Illustrations are simplified relative-motion diagrams, not surveyed profiles.
 
 ## Studies
 - Living with Floods — Bekasi flood susceptibility and SAR-derived potential residual inundation.

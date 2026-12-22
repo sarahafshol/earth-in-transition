@@ -1,0 +1,523 @@
+<?xml version="1.0" encoding="utf-8"?>
+<nrml
+xmlns="http://openquake.org/xmlns/nrml/0.5"
+xmlns:gml="http://www.opengis.net/gml"
+>
+  <sourceModel
+  name="Indonesia Megathrust"
+  >
+    <sourceGroup
+    name="Indonesia Megathrust Merged MFDs"
+    tectonicRegion="Subduction Interface"
+    >
+        <complexFaultSource
+        id="M10_SUMBA_GR"
+        name="Sumba GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            119.63846 -11.11457 5.0 119.1966 -11.11457 5.0 118.72461 -11.05432 5.0 117.92123 -11.08445 5.0 117.2643 -11.11729 5.0 116.51532 -11.15474 5.0 115.78224 -11.18487 5.0 115.01903 -11.01415 5.0 114.2759 -10.96394 5.0 113.72358 -10.86352 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            119.47778 -9.22664 50.0 119.06093 -9.25073 50.0 118.51715 -9.28216 50.0 117.87083 -9.31952 50.0 117.19637 -9.34475 50.0 116.50528 -9.36723 50.0 115.92378 -9.32108 50.0 115.23996 -9.2668 50.0 114.44405 -9.20857 50.0 114.00476 -9.17642 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0260015956317 0.0201372424986 0.0155955250283 0.0120781383511 0.00935405674148 0.00724435960075 0.00561047976032 0.00434510224172 0.00336511569375 0.00260615355 0.00201836636368 0.00156314764264 0.00121059813355 0.000937562006926 0.000726105957435 0.00056234132519 0.000435511873686 0.000337287308659 0.00026121613544 0.000202301917868 0.000156675107011
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M11_N_SUL_GR"
+        name="North Sulawesi GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            119.33232 1.62531 5.0 119.41092 1.79997 5.0 119.58559 1.92224 5.0 119.79519 2.04451 5.0 120.09213 2.07944 5.0 120.51133 2.09691 5.0 120.87813 2.18424 5.0 121.41087 2.08817 5.0 121.97854 2.11437 5.0 122.35407 2.07944 5.0 123.26234 1.81744 5.0 123.74497 1.69827 5.0 124.19682 1.56417 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            119.89126 0.7083 50.0 119.96986 0.8917 50.0 120.26679 1.06637 50.0 120.58171 1.11819 50.0 120.95673 1.1799 50.0 121.3672 1.17117 50.0 121.79514 1.11877 50.0 122.27547 1.05764 50.0 123.07021 0.9179 50.0 123.48941 0.7869 50.0 123.98722 0.63843 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0734513868157 0.0594839774069 0.0481725903559 0.0390121602953 0.0315936643568 0.0255858588691 0.0207204889776 0.0167803107829 0.013589391171 0.0110052522142 0.00891250938134 0.00721771949669 0.00584520840359 0.00473369203348 0.00383354000759 0.00310455958813 0.00251420103016 0.00203610420113 0.00164892157315 0.00133536503333 0.0010814339513
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M12_PHILIP_GR"
+        name="Philippine GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            126.8504 9.9777 5.0 127.2445 8.6917 5.0 127.3502 6.8849 5.0 127.4345 5.8917 5.0 127.7132 5.2836 5.0 128.1313 4.6502 5.0 129.0216 3.3391 5.0 129.1622 2.7768 5.0 129.3184 1.371 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            125.5381 9.6599 50.0 126.0859 8.3754 50.0 126.3504 7.242 50.0 126.4036 6.6996 50.0 126.4448 6.2786 50.0 126.7755 5.5997 50.0 127.1829 5.0867 50.0 127.5358 4.3208 50.0 128.296 3.2439 50.0 128.3749 2.6123 50.0 128.4242 1.9644 50.0 128.4805 1.2242 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.204880204996 0.16927779761 0.139862085575 0.11555799554 0.0954772716167 0.0788860117619 0.0651778454319 0.0538517721998 0.0444938513975 0.0367620735829 0.0303738609195 0.025095739637 0.020734807129 0.0171316818272 0.0141546781892 0.0116949939102 0.00966273346037 0.00798362262033
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M13_PAPUA_GR"
+        name="North Banda Sea GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            134.54985 0.16504 5.0 134.71134 0.20231 5.0 134.99706 0.10293 5.0 135.41943 -0.12068 5.0 135.81695 -0.2946 5.0 136.28901 -0.35671 5.0 136.68654 -0.43125 5.0 137.05922 -0.60516 5.0 137.5437 -0.69212 5.0 137.97849 -0.77908 5.0 138.71142 -1.08964 5.0 139.00957 -1.43748 5.0 139.0841 -1.64866 5.0 139.43194 -1.82258 5.0 139.73008 -1.79773 5.0 139.95369 -1.88469 5.0 140.15245 -2.03376 5.0 140.37606 -2.14557 5.0 140.64935 -2.14557 5.0 141.00961 -2.14557 5.0 141.29533 -2.24495 5.0 141.66801 -2.44371 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            134.32624 -0.33186 50.0 134.44005 -0.39073 50.0 134.71056 -0.53065 50.0 135.11872 -0.74177 50.0 135.40701 -0.89088 50.0 135.90495 -0.97518 50.0 136.36501 -1.05306 50.0 136.6912 -1.10828 50.0 137.2085 -1.27113 50.0 137.70907 -1.42872 50.0 138.20054 -1.58344 50.0 138.57256 -1.95546 50.0 138.75956 -2.14246 50.0 139.16147 -2.3012 50.0 139.42601 -2.40568 50.0 139.64764 -2.49321 50.0 139.86828 -2.58036 50.0 140.15721 -2.67329 50.0 140.42015 -2.75786 50.0 140.73395 -2.85879 50.0 141.08176 -2.97066 50.0 141.46148 -3.09279 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.081940762318 0.0656749876817 0.0526380751775 0.0421890746568 0.0338142687474 0.0271019163189 0.0217220095352 0.0174100492635 0.0139540411704 0.0111840731774 0.0089639618595 0.00718455708793 0.00575837574487 0.00461530068079 0.0036991334567 0.00296483138952 0.00237629306193 0.00190458342289 0.00152651121736 0.00122348880533 0.000980618314322 0.000785959196518
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M1_ACEH_ANDAMAN_GRCH"
+        name="Aceh Andaman GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            95.624 2.011 5.0 94.892 2.365 5.0 94.037 2.968 5.0 93.542 3.619 5.0 93.32 4.09 5.0 92.947 4.885 5.0 92.887 5.246 5.0 92.749 6.064 5.0 92.628 6.78 5.0 92.452 7.165 5.0 92.187 7.474 5.0 91.93 8.223 5.0 91.747 8.788 5.0 91.548 9.39 5.0 91.438 9.985 5.0 91.471 10.69 5.0 91.67 11.604 5.0 91.78 12.1 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            96.476 3.069 50.0 95.885 3.676 50.0 95.293 4.191 50.0 94.978 4.513 50.0 94.641 4.899 50.0 94.359 5.378 50.0 94.192 5.645 50.0 93.959 6.545 50.0 93.636 7.198 50.0 93.47 7.601 50.0 93.32 8.004 50.0 93.083 8.637 50.0 92.921 9.171 50.0 92.79 9.593 50.0 92.749 10.096 50.0 92.749 10.742 50.0 92.858 11.577 50.0 92.914 12.011 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0506372374405 0.04179939581305 0.0345040444274 0.02848196866705 0.0235109406046 0.01940751829955 0.01602027638455 0.01322421813425 0.01091616280925 0.0090109380583 0.0074382368704 0.00614002308995 0.00506838975445 0.004183791221405 0.00345358384662 0.002850821361405 0.00235326049564 0.001942540151875 0.00160350384015 0.00132364037001 0.001092622159825 0.000901924126215 0.000744509089565 0.00061456808653 0.000507306006435 0.0004187646410635 0.000345676618019 0.0011151382811665001
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M2_NIAS_SIMELUE_GRCH"
+        name="Nias Simelue GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            97.4428 -0.58195 5.0 97.20115 -0.22984 5.0 97.1045 -0.02962 5.0 97.09759 0.24655 5.0 97.04926 0.37082 5.0 96.96641 0.48129 5.0 96.83523 0.57104 5.0 96.6143 1.006 5.0 96.39337 1.3305 5.0 96.05506 1.61357 5.0 95.79961 1.86212 5.0 95.63391 2.01263 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            98.67864 0.24516 50.0 98.49223 0.56966 50.0 98.34724 0.82511 50.0 98.29891 0.99772 50.0 98.22297 1.34293 50.0 98.18154 1.55695 50.0 97.96103 1.95073 50.0 97.79491 2.24737 50.0 97.52565 2.59948 50.0 97.16663 2.84803 50.0 96.84904 2.9654 50.0 96.46931 3.06206 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0305471012453 0.02496720943605 0.02040656957985 0.0166789998331 0.01363232729265 0.01114217574635 0.0091068881855 0.00744337679745 0.0060837310199 0.004972445185775 0.00406415258082 0.00332177340988 0.00271500106533 0.00221906490154 0.00181371900738 0.00148241569476 0.001211629962045 0.000990307354485 0.00080941268132 0.000661561166555 0.00054071697565 0.0004419468108695 0.0028671546843530003
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M3_BATU_GRCH"
+        name="Batu GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            97.81562 -1.08596 5.0 97.60159 -0.80289 5.0 97.4497 -0.58195 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            99.01004 -0.25746 50.0 98.83307 0.00259 50.0 98.67174 0.23964 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.03823578442195 0.0317958181412 0.02644052074655 0.02198720392235 0.01828394913085 0.0152044251284 0.01264357835555 0.0105140491852 0.00874319177375 0.0072705958519 0.0060460259147 0.0050277075093 0.00418090215878 0.005982658477265
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M4_MENTAWAI_SIBERUT_GRCH"
+        name="Mentawai Siberut GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            99.3158 -3.28749 5.0 98.83448 -2.65693 5.0 98.50161 -2.29846 5.0 98.10473 -1.70953 5.0 97.89989 -1.34466 5.0 97.81937 -1.07489 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            100.65406 -2.32034 50.0 100.20209 -1.74809 50.0 99.72961 -1.15585 50.0 99.42642 -0.78216 50.0 99.14501 -0.437 50.0 98.99886 -0.25773 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0273507981447 0.0224993516936 0.01850844805165 0.01522544533485 0.01252477706385 0.01030314956635 0.00847559125765 0.00697220269435 0.00573548309885 0.004718131101385 0.003881235583145 0.003192787425395 0.00262645524225 0.00216057827235 0.001777337909995 0.00146207618892 0.001202735152495 0.000989395667615 0.000813898043195 0.000669529942775 0.00055076965477 0.000453074901116 0.0003727091066895 0.000306598484858 0.0027581506411110002
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M5_MENTAWAI_PAGAI_GRCH"
+        name="Mentawai Pagaichar GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            100.76816 -5.1628 5.0 100.6018 -4.87002 5.0 100.30667 -4.46757 5.0 100.01624 -4.07152 5.0 99.74342 -3.70554 5.0 99.33086 -3.29963 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            102.09234 -4.21791 50.0 101.86936 -3.92608 50.0 101.55535 -3.51512 50.0 101.18936 -3.03614 50.0 100.89459 -2.65036 50.0 100.64838 -2.32813 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.04082911856795 0.0352996178947 0.03051897927795 0.02638578408825 0.02281234885385 0.01972286510375 0.01705179113265 0.01474246156945 0.01274588525255 0.01101970590905 0.0095273035898 0.0082370177972 0.00712147582485 0.00615701206105 0.00532316593525 0.004602247858765 0.003978963949485 0.003440091580715 0.002974198870345 0.002571402159745 0.002223156337345 0.0019220735588 0.001661766517885 0.001436712943335 0.003748074614985
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M6_ENGGANO_GRCH"
+        name="Enggano GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            102.42482 -7.01087 5.0 101.98152 -6.54704 5.0 101.6114 -6.15979 5.0 101.291 -5.76658 5.0 101.00143 -5.41119 5.0 100.78291 -5.14301 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            103.64495 -5.82086 50.0 103.20282 -5.41296 50.0 102.80461 -5.04558 50.0 102.47754 -4.74383 50.0 102.28157 -4.47339 50.0 102.10096 -4.22415 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0277952128635 0.021825791612 0.0171383893273 0.01345767401965 0.0105674451992 0.0082979345372 0.00651583389225 0.0051164649614 0.00401763061093 0.0031547867224 0.002477250954025 0.00194522572497 0.00152746055661 0.00119941645951 0.000941824544745 0.000739554194085 0.00058072430692 0.000456005419678 0.0003580717051065 0.00278710683073
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M7_S_SUNDA_GRCH"
+        name="Selat Sunda GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            105.499 -8.6944 5.0 105.39857 -8.47347 5.0 105.27807 -8.29271 5.0 105.11739 -8.13203 5.0 104.786 -8.00148 5.0 104.35418 -7.89102 5.0 103.94245 -7.76047 5.0 103.49652 -7.57181 5.0 102.89806 -7.31861 5.0 102.43611 -7.01734 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            106.31242 -7.4592 50.0 106.0715 -7.33618 50.0 105.84043 -7.21819 50.0 105.63779 -7.11687 50.0 105.36177 -6.97886 50.0 105.05714 -6.82654 50.0 104.80827 -6.65074 50.0 104.51345 -6.44248 50.0 104.04614 -6.11238 50.0 103.64118 -5.8424 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.01636703474395 0.01255943215755 0.00963762456595 0.00739554194085 0.00567505407835 0.00435481794978 0.003341719587845 0.002564306919955 0.00196775037728 0.0015099758602 0.001158697324985 0.00088913970502 0.000682291568295 0.000523564274025 0.000401763061093 0.0003082975009305 0.0002365756294805 0.000181539027385 0.0001393060584315 0.000106898104475 8.202948866e-05 6.29462705895e-05 0.0025542387120845
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M8_WEST_CENT_JAVA_GRCH"
+        name="West cent Java GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            110.09959 -10.23086 5.0 109.75703 -10.19432 5.0 109.1664 -10.11417 5.0 108.49054 -9.99668 5.0 107.90034 -9.83168 5.0 107.26866 -9.56493 5.0 106.6959 -9.32306 5.0 106.18222 -9.07356 5.0 105.86679 -8.92035 5.0 105.49021 -8.68687 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            110.34061 -8.6718 50.0 110.03934 -8.64168 50.0 109.37655 -8.61155 50.0 108.81132 -8.49962 50.0 108.32463 -8.34443 50.0 107.82503 -8.14459 50.0 107.41978 -7.99937 50.0 106.92123 -7.82072 50.0 106.58885 -7.62616 50.0 106.30363 -7.4592 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.01694220780695 0.0132120437866 0.01030314956635 0.00803470626505 0.0062657058747 0.00488618610478 0.003810395050125 0.00297146079308 0.00231723459868 0.0018070493132 0.00140919146563 0.00109892993639 0.000856978653755 0.000668297758275 0.000521158714695 0.000406415258082 0.0003169348556285 0.0002471553434935 0.000192739178833 0.0001503038151315 0.000117211440766 9.1405010807e-05 0.002577216547815
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+        <complexFaultSource
+        id="M9_EAST_JAVA_GRCH"
+        name="East Java GR Megathrust"
+        tectonicRegion="Subduction Interface"
+        >
+            <complexFaultGeometry>
+                <faultTopEdge>
+                    <LineString>
+                        <posList>
+                            113.72233 -10.84846 5.0 113.44365 -10.75054 5.0 113.17251 -10.6451 5.0 112.1934 -10.56225 5.0 111.17662 -10.35137 5.0 110.41592 -10.23839 5.0 110.10712 -10.23839 5.0
+                        </posList>
+                    </LineString>
+                </faultTopEdge>
+                <faultBottomEdge>
+                    <LineString>
+                        <posList>
+                            114.00853 -9.15383 50.0 113.64784 -9.10894 50.0 113.3701 -9.07438 50.0 112.3139 -8.94294 50.0 111.40257 -8.86763 50.0 110.65344 -8.7275 50.0 110.35567 -8.6718 50.0
+                        </posList>
+                    </LineString>
+                </faultBottomEdge>
+            </complexFaultGeometry>
+            <magScaleRel>
+                StrasserInterface
+            </magScaleRel>
+            <ruptAspectRatio>
+                2.0
+            </ruptAspectRatio>
+            <incrementalMFD
+            binWidth="0.1"
+            minMag="6.5"
+            >
+                <occurRates>
+                    0.0203690138902 0.01588437035325 0.01238711028815 0.0096598415851 0.00753303533095 0.0058744877747 0.00458110245061 0.00357248163038 0.00278592874466 0.00217255112086 0.001694220780695 0.00132120437866 0.001030314956635 0.000803470626505 0.00062657058747 0.000488618610478 0.0003810395050125 0.000297146079308 0.000231723459868 0.00018070493132 0.000140919146563 0.000109892993639 0.0025916340335105
+                </occurRates>
+            </incrementalMFD>
+            <rake>
+                90.0
+            </rake>
+        </complexFaultSource>
+    </sourceGroup>
+
+  </sourceModel>
+</nrml>

@@ -1,0 +1,54 @@
+{
+  "source_version": "v2017.1.0",
+  "model_release_copyright_year": 2023,
+  "crustal_source_count": 251,
+  "subduction_source_count": 13,
+  "mechanism_counts": {
+    "normal": 22,
+    "strike-slip": 146,
+    "reverse": 83
+  },
+  "group_counts": {
+    "AD": 10,
+    "J": 25,
+    "KM": 3,
+    "NT": 47,
+    "PM": 80,
+    "SL": 38,
+    "SM": 48
+  },
+  "group_labels": {
+    "AD": "Andaman",
+    "J": "Java",
+    "KM": "Kalimantan",
+    "NT": "Nusa Tenggara & surrounding seas",
+    "PM": "Papua–Maluku & surrounding seas",
+    "SL": "Sulawesi & surrounding seas",
+    "SM": "Sumatra"
+  },
+  "extent_wgs84": [
+    91.438,
+    -12.0756,
+    141.94611,
+    12.6033
+  ],
+  "qc": {
+    "archive_crc": "PASS",
+    "unique_source_ids": "PASS",
+    "exact_duplicate_crustal_traces": 0,
+    "exact_duplicate_subduction_top_edges": 0,
+    "valid_simple_line_geometry_count": 264,
+    "complete_crustal_rake_dip_depth_records": 251,
+    "mechanism_count_reconciliation": "PASS",
+    "scope": "Structural checks only; no independent geological validation."
+  },
+  "source_files": {
+    "Indonesia_Crustal_faults.xml": "b0b7760d42544fc186c676944f041b7c8ea9205d162377358e4f95ef8137ba86",
+    "Indonesia_Sub.xml": "a1c717a5a8211164e3e33a9cb434bc836de28dcd6ab9ce2c1bdd076cc3cd2d7a",
+    "LICENSE.txt": "be6e2488f46035392e6ee24d99a4bdb19c910182436a040ce8e0b51dcbdf9964",
+    "MODEL-README.md": "ba9d895b5ed5ee3c265811ec87ba462e90a7868a395c634ff74ef73ee72be92e"
+  },
+  "source_archive_sha256": "2e5ec988da715e5473567e4be367342c69376e0ded9985b746e58cc619f97a93",
+  "license": "CC BY-SA 4.0",
+  "data_changes": "Extracted model lines and properties, simplified display names by removing code and bracketed model suffix, mapped rake to class, calculated WGS84 geodesic line length, projected subduction upper edge to 2D while retaining depth metadata. No coordinate simplification, no spatial clipping, no deduplication beyond audit."
+}
