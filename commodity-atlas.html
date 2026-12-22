@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Explore the reported production and plantation area of twelve Indonesian commodities by province, using BPS 2025 statistics.">
+<title>The Geography of Commodities — Earth in Transition</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="editorial.css"><link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css"><link rel="stylesheet" href="commodity-atlas.css">
+<script defer src="assets/vendor/leaflet/leaflet.min.js"></script><script defer src="map-base.js"></script><script defer src="commodity-atlas.js"></script>
+</head>
+<body class="editorial-home commodity-page">
+<header><a class="brand" href="index.html">EARTH IN TRANSITION<span class="brand-sub">An atlas by Sarah Afsholnissa</span></a><nav aria-label="Main navigation"><a href="index.html#research">Spatial studies</a><a href="index.html#thematic-atlas" aria-current="page">Thematic atlas</a><a href="index.html#about">About</a></nav></header>
+<main>
+<section class="commodity-hero">
+<div><a class="back-link" href="index.html#thematic-atlas">← Thematic atlas</a><p class="kicker">Resources &amp; livelihoods · Indonesia · 2025</p><h1>The geography<br>of <em>commodities.</em></h1><p class="hero-deck">We encounter coffee, coconut and cocoa every day, but rarely stop to ask where they come from. This atlas traces the geography of twelve plantation commodities through the statistics reported by Indonesia's provinces.</p><a class="primary-link" href="#explore">Explore the map <span aria-hidden="true">↓</span></a></div>
+<figure class="commodity-hero-image"><img src="assets/commodities/cover.webp" alt="Three maps comparing Indonesia's reported coffee, cocoa and oil palm production by province in 2025"><figcaption>Three of twelve commodities · BPS 2025</figcaption></figure>
+</section>
+<section id="explore" class="commodity-explore">
+<div class="section-title"><div><h2>Where the harvest comes from</h2></div><p>Choose a crop and compare reported production or total plantation area across Indonesia. Colours show each province's share of the national total.</p></div>
+<div class="commodity-controls">
+<div class="commodity-control"><label for="crop-select">Commodity</label><select id="crop-select" disabled><option value="coffee">Coffee · Kopi</option></select></div>
+<fieldset class="metric-control"><legend>Show on map</legend><div class="metric-buttons"><button id="metric-production" type="button" aria-pressed="true" disabled>Production</button><button id="metric-area" type="button" aria-pressed="false" disabled>Plantation area</button></div></fieldset>
+<div class="commodity-control"><label for="province-select">Find a province</label><select id="province-select" disabled><option value="">All provinces</option></select></div>
+<button id="commodity-reset" class="commodity-reset" type="button" disabled>Reset map ↺</button>
+</div>
+<div class="commodity-summary">
+<div><span class="kicker" id="national-label">National production</span><strong id="national-value">826,407 <small>t</small></strong><span id="national-form">Dried coffee beans</span></div>
+<div><span class="kicker">Largest reported share</span><strong id="leader-name">Sumatera Selatan</strong><span id="leader-value">228,000 t · 27.6%</span></div>
+<div><span class="kicker" id="coverage-label">Numeric province records</span><strong id="coverage-value">—</strong><span>From 38 provincial rows</span></div>
+</div>
+<p class="map-status" id="commodity-status" role="status" aria-live="polite">Loading province boundaries and BPS statistics…</p>
+<div class="commodity-map-frame">
+<div class="commodity-map-col">
+<div id="commodity-map" role="region" aria-label="Interactive thematic map of Indonesia's provinces" hidden></div>
+<figure id="commodity-fallback"><img src="assets/commodities/coffee-map.webp" alt="Static map of reported coffee production by province, 2025"><figcaption>Static coffee map. The interactive map appears once data and scripts are available.</figcaption></figure>
+<div class="map-legend" id="commodity-legend"><p>Share of national reported production</p><div class="legend-items"></div></div>
+</div>
+<div class="commodity-side">
+<div class="province-detail" id="province-detail" aria-live="polite"><p class="kicker">Province profile</p><h3>Select a province</h3><p>Click a province, use the dropdown or choose one in the ranking.</p></div>
+<div class="rank-heading"><h3 id="rank-title">Top five provinces</h3><span>2025</span></div>
+<ol id="commodity-ranking" class="commodity-ranking" aria-label="Top five provinces"></ol>
+</div></div>
+<p class="map-footnote">Statistical province totals, not surveyed plantation footprints. Boundaries: © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL; 2026, display-generalized). Map context: Natural Earth.</p>
+<div class="commodity-insight"><p class="kicker">Reading the map</p><h3 id="insight-title">A different geography for every crop.</h3><p id="insight-body">The same province can lead in one commodity and have little reported production of another. Select a commodity to see how its geography changes.</p></div>
+</section>
+<section class="commodity-data">
+<div class="section-title"><div><h2>Read the numbers</h2></div><p>All 38 provincial rows, with the original reporting precision preserved. Select a row to view the province on the map.</p></div>
+<div class="table-scroll" tabindex="0" aria-label="Scrollable province statistics table"><table class="province-table"><thead><tr><th scope="col">Province</th><th scope="col">Production (t)</th><th scope="col">Area (ha)</th><th scope="col">Selected share</th></tr></thead><tbody id="commodity-table"></tbody></table></div>
+<p class="map-footnote" id="table-caption">Numeric values are reported at whole-tonne/hectare precision. A dash (–) means a null entry in the source; NA means unavailable; ~0 means less than one unit as marked by BPS. Null and ~0 are not converted into numeric zeros.</p>
+</section>
+<section id="method" class="commodity-method">
+<div class="section-title"><div><h2>How to read this atlas</h2></div><p>The aim is to make the statistics easier to explore, not to estimate new production values.</p></div>
+<div class="commodity-method-grid">
+<div><h3>From tables to maps</h3><ol><li>Extracted 2025 provincial data for 12 crops from BPS publication no. 05100.26021, preserving source values and reporting symbols.</li><li>Matched the 38 statistical province names to 38 administrative polygons, including Papua's newer provinces. Three name variants were standardized.</li><li>Calculated each numeric province value as a share of the published national total for that commodity and measure. The same share classes are used throughout, not absolute tonnage classes.</li><li>Generalized each administrative geometry for national-scale web rendering; verified all geometries remain valid. No areas or production statistics are derived from those boundaries.</li></ol></div>
+<div><h3>Internal quality checks</h3><dl class="commodity-qc"><div><dt>Province matches</dt><dd>38 / 38</dd></div><div><dt>Commodity–province records</dt><dd>456 / 456</dd></div><div><dt>Valid display geometries</dt><dd>38 / 38</dd></div><div><dt>Largest difference from national production totals</dt><dd>3 t</dd></div><div><dt>Largest difference from national area totals</dt><dd>3 ha</dd></div></dl><p class="map-footnote">Small reconciliation differences are consistent with independently rounded source values. No independent survey validation was performed.</p></div></div>
+<div class="commodity-limit"><h3>What the map does not show</h3><p>A province's colour represents its reported total, not the location of individual farms, a suitability map, productivity per unit of province area, or the environmental impact of production. Plantation area includes immature, mature and damaged stands. Product forms differ between crops (oil palm is CPO, coconut is copra); tonnages should not be treated as directly comparable harvested biomass. The 2026 map boundaries are a visualization reference for 2025 statistics, not legal boundary evidence.</p></div>
+<h3>Data &amp; attribution</h3><p>BPS–Statistics Indonesia, <em>Indonesian Permanent Estate Crops Statistics 2025</em>, Volume 2 (2026), publication 05100.26021. BPS draws on its Estate Crops Establishment Survey and Ministry of Agriculture statistics. The source tables and printed page numbers are recorded in the downloadable CSV. This is an independent, noncommercial educational visualization. BPS restricts commercial reproduction without written permission.</p>
+<p>Province geometry: © OpenStreetMap contributors, derived from the 9 October 2026 Geofabrik extract, distributed through <a href="https://github.com/ahsa29/kpu-osm-boundaries-2026" target="_blank" rel="noopener">kpu-osm-boundaries-2026</a> (snapshot 2026-10-10b). Display geometry simplified per feature at 0.003°; individual polygons were checked for validity, not for seamless legal boundary topology. Derived geometry is distributed separately under <a href="https://opendatacommons.org/licenses/odbl/1-0/" target="_blank" rel="noopener">ODbL 1.0</a>. Map background: Natural Earth (generalized).</p>
+<div class="commodity-downloads"><a href="data/commodities/commodity-2025.csv" download>Province statistics CSV ↓</a><a href="data/commodities/quality-control.csv" download>Statistical reconciliation CSV ↓</a><a href="data/commodities/provinces.geojson" download>Display boundary GeoJSON ↓</a><a href="data/commodities/geometry-qc.csv" download>Boundary audit CSV ↓</a><a href="data/commodities/BOUNDARY-LICENSE.txt" download>Boundary license &amp; provenance ↓</a><a href="data/commodities/extract-statistics.py" download>Statistics extraction script ↓</a><a href="data/commodities/build-boundaries.py" download>Boundary processing script ↓</a><a href="https://www.bps.go.id/id/publication/2026/08/31/917571f773e8dde67bf24f13/statistik-tanaman-perkebunan-tahunan-indonesia-2025-kelapa-sawit-kopi-kakao-karet-teh-dan-komoditas-perkebunan-unggulan.html" target="_blank" rel="noopener">BPS source publication ↗</a></div>
+</section>
+</main>
+<footer><div>EARTH IN TRANSITION <span>© 2026 Sarah Afsholnissa</span></div><a href="index.html#thematic-atlas">Return to thematic atlas ↑</a></footer>
+</body></html>

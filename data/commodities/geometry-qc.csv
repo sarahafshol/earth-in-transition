@@ -1,0 +1,39 @@
+province,source_name,code,source_valid,display_valid,original_vertices,display_vertices,geodesic_area_change_pct
+Aceh,Aceh,ID_AC,True,True,6292,1898,0.05048718786368237
+Bali,Bali,ID_BA,True,True,1413,378,0.0029926462733936166
+Banten,Banten,ID_BT,True,True,2478,629,0.09448640753384431
+Bengkulu,Bengkulu,ID_BE,True,True,2409,555,0.020557670802410014
+D.I. Yogyakarta,Daerah Istimewa Yogyakarta,ID_YO,True,True,745,148,0.12404857521413885
+DKI Jakarta,Daerah Khusus Jakarta,ID_JK,True,True,1404,594,-0.44878791886090985
+Gorontalo,Gorontalo,ID_GO,True,True,3417,1089,-0.03310263074922029
+Jambi,Jambi,ID_JA,True,True,1157,466,0.012641711835186697
+Jawa Barat,Jawa Barat,ID_JB,True,True,2572,570,0.04365265502686431
+Jawa Tengah,Jawa Tengah,ID_JT,True,True,3604,876,0.07806935312614839
+Jawa Timur,Jawa Timur,ID_JI,True,True,9381,2603,0.03321776276709304
+Kalimantan Barat,Kalimantan Barat,ID_KB,True,True,7653,2268,0.007237958601695197
+Kalimantan Selatan,Kalimantan Selatan,ID_KS,True,True,2979,823,0.01935470755149013
+Kalimantan Tengah,Kalimantan Tengah,ID_KT,True,True,3894,1106,0.007424976095665514
+Kalimantan Timur,Kalimantan Timur,ID_KI,True,True,6591,1937,-0.015553224811141558
+Kalimantan Utara,Kalimantan Utara,ID_KU,True,True,4338,1335,-0.03772203077960106
+Bangka Belitung,Kepulauan Bangka Belitung,ID_BB,True,True,4833,1500,0.014421206716125724
+Kepulauan Riau,Kepulauan Riau,ID_KR,True,True,23694,9333,-1.0624507962633727
+Lampung,Lampung,ID_LA,True,True,4090,1025,0.032959102015559
+Maluku,Maluku,ID_MA,True,True,61484,7399,-0.20264582425312905
+Maluku Utara,Maluku Utara,ID_MU,True,True,15577,4056,-0.13196182418546423
+Nusa Tenggara Barat,Nusa Tenggara Barat,ID_NB,True,True,8524,2921,0.047647255863772116
+Nusa Tenggara Timur,Nusa Tenggara Timur,ID_NT,True,True,15459,4169,0.05728043156428685
+Papua,Papua,ID_PA,True,True,8669,2434,-0.022343475503725157
+Papua Barat,Papua Barat,ID_PB,True,True,11222,2952,-0.03524545356549545
+Papua Barat Daya,Papua Barat Daya,ID_PD,True,True,74338,18162,-0.18664642730745576
+Papua Pegunungan,Papua Pegunungan,ID_PE,True,True,2486,637,-0.03703104413430863
+Papua Selatan,Papua Selatan,ID_PS,True,True,3485,966,-0.021641351478208014
+Papua Tengah,Papua Tengah,ID_PT,True,True,4348,1164,0.004532353428273846
+Riau,Riau,ID_RI,True,True,3544,1178,-0.04521625049365994
+Sulawesi Barat,Sulawesi Barat,ID_SR,True,True,2959,816,0.016619189798690013
+Sulawesi Selatan,Sulawesi Selatan,ID_SN,True,True,7637,2437,-0.03504005082706341
+Sulawesi Tengah,Sulawesi Tengah,ID_ST,True,True,20629,6739,-0.01833541435155522
+Sulawesi Tenggara,Sulawesi Tenggara,ID_SG,True,True,21804,4322,-0.054355124270512395
+Sulawesi Utara,Sulawesi Utara,ID_SA,True,True,7971,2806,-0.05666041977773905
+Sumatera Barat,Sumatera Barat,ID_SB,True,True,6334,2146,0.018400055775062065
+Sumatera Selatan,Sumatera Selatan,ID_SS,True,True,3770,910,-0.013644268042208762
+Sumatera Utara,Sumatera Utara,ID_SU,True,True,7769,2390,-0.027192317541268263

@@ -1,0 +1,16 @@
+Province boundaries, Earth in Transition thematic atlas
+
+© OpenStreetMap contributors. ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Source: https://github.com/ahsa29/kpu-osm-boundaries-2026
+Snapshot: data/2026-10-10b/MapNational.geojson; derived from Geofabrik Indonesia, 9 October 2026.
+Original data license: https://github.com/ahsa29/kpu-osm-boundaries-2026/blob/main/DATA_LICENSE.md
+OSM attribution and legal notice: https://www.openstreetmap.org/copyright
+
+Changes: normalized three display name aliases to the BPS source table, retained original
+names and IDs, performed per-feature topology-preserving simplification (0.003 degrees)
+and coordinate rounding where valid. All 38 original and generated polygon geometries
+passed individual geometry validity checks. Generalized geometry is not a legal boundary
+reference; adjacent boundaries are not guaranteed to coincide after simplification.
+The derivative provinces.geojson is available under ODbL 1.0.
+Separate BPS statistical data remain attributed to BPS; this is not a license grant for BPS data.
+Static cover and fallback map are produced works incorporating the ODbL geometry.
