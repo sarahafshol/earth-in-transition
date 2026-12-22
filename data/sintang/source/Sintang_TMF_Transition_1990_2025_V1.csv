@@ -1,0 +1,37 @@
+from_id,from_class,to_id,to_class,transition_code,area_km2
+1.0,Undisturbed forest,1.0,Undisturbed forest,11.0,11100.27245668004
+1.0,Undisturbed forest,2.0,Degraded forest,12.0,4493.929189874228
+1.0,Undisturbed forest,3.0,Deforested land,13.0,3336.725348338886
+1.0,Undisturbed forest,4.0,Forest regrowth,14.0,801.651312342654
+1.0,Undisturbed forest,5.0,Water,15.0,15.073646030052737
+1.0,Undisturbed forest,6.0,Other land cover,16.0,0
+2.0,Degraded forest,1.0,Undisturbed forest,21.0,0
+2.0,Degraded forest,2.0,Degraded forest,22.0,633.2107087389263
+2.0,Degraded forest,3.0,Deforested land,23.0,60.11282117644647
+2.0,Degraded forest,4.0,Forest regrowth,24.0,48.246368610581825
+2.0,Degraded forest,5.0,Water,25.0,0
+2.0,Degraded forest,6.0,Other land cover,26.0,0
+3.0,Deforested land,1.0,Undisturbed forest,31.0,0
+3.0,Deforested land,2.0,Degraded forest,32.0,0
+3.0,Deforested land,3.0,Deforested land,33.0,576.7316897350576
+3.0,Deforested land,4.0,Forest regrowth,34.0,109.36765062092704
+3.0,Deforested land,5.0,Water,35.0,0.7956262392578128
+3.0,Deforested land,6.0,Other land cover,36.0,0
+4.0,Forest regrowth,1.0,Undisturbed forest,41.0,0
+4.0,Forest regrowth,2.0,Degraded forest,42.0,0
+4.0,Forest regrowth,3.0,Deforested land,43.0,0
+4.0,Forest regrowth,4.0,Forest regrowth,44.0,1.559202433000394
+4.0,Forest regrowth,5.0,Water,45.0,0
+4.0,Forest regrowth,6.0,Other land cover,46.0,0
+5.0,Water,1.0,Undisturbed forest,51.0,0
+5.0,Water,2.0,Degraded forest,52.0,0
+5.0,Water,3.0,Deforested land,53.0,0
+5.0,Water,4.0,Forest regrowth,54.0,0
+5.0,Water,5.0,Water,55.0,86.50777660712023
+5.0,Water,6.0,Other land cover,56.0,0
+6.0,Other land cover,1.0,Undisturbed forest,61.0,0
+6.0,Other land cover,2.0,Degraded forest,62.0,0
+6.0,Other land cover,3.0,Deforested land,63.0,0
+6.0,Other land cover,4.0,Forest regrowth,64.0,442.8545404613991
+6.0,Other land cover,5.0,Water,65.0,0
+6.0,Other land cover,6.0,Other land cover,66.0,708.0116091810186

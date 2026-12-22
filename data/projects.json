@@ -1,5 +1,36 @@
 [
   {
+    "id": "sintang-forest",
+    "title": "The Forests We Keep",
+    "location": "Sintang, West Kalimantan",
+    "category": "Forest Ecology",
+    "status": "Published",
+    "description": "Thirty-five years of tropical moist forest change, from undisturbed forest to degradation, deforestation and regrowth.",
+    "methods": [
+      "JRC Tropical Moist Forest v2025",
+      "Annual area statistics",
+      "Common classified domain",
+      "Endpoint transition matrix",
+      "Categorical web cartography"
+    ],
+    "cover": "assets/sintang/cover.webp",
+    "findings": [
+      "Undisturbed forest-class area fell 43.79% from 1990 to 2025.",
+      "Combined mapped forest occupied 78.66% of the common class-coded domain in 2025, down from 91.42%.",
+      "41.53% of the domain had different endpoint classes."
+    ],
+    "question": "How has the condition of Sintang’s tropical moist forest changed over 35 years?",
+    "coordinates": [
+      0.22,
+      112.13
+    ],
+    "studyUrl": "sintang.html",
+    "limitations": "Source-class analysis, not independent ground validation or evidence of causes; common class-code coverage is not observation quality. Class 6 includes other cover and no data.",
+    "sources": [
+      "EC JRC Tropical Moist Forest v2025; geoBoundaries v6"
+    ]
+  },
+  {
     "id": "bekasi-flood",
     "title": "Living with Floods",
     "location": "Bekasi, West Java",

@@ -1,0 +1,47 @@
+{
+  "status": "PASS",
+  "annual_records": 36,
+  "transition_records": 36,
+  "common_area_km2": 22415.04994706991,
+  "annual_max_area_error_km2": 3.5652192309498787e-10,
+  "annual_max_forest_error_km2": 3.637978807091713e-12,
+  "annual_max_share_error_pp": 1.4210854715202004e-14,
+  "matrix_area_error_km2": 3.128661774098873e-10,
+  "max_row_error_km2": 1.6007106751203537e-10,
+  "max_column_error_km2": 1.000444171950221e-11,
+  "valid_boundary": true,
+  "raster_width": 3297,
+  "raster_height": 2209,
+  "raster_bands": [
+    "Dec1990",
+    "Dec1995",
+    "Dec2000",
+    "Dec2005",
+    "Dec2010",
+    "Dec2015",
+    "Dec2020",
+    "Dec2025",
+    "transition_code"
+  ],
+  "valid_display_pixels": 2788500,
+  "shared_display_mask": true,
+  "transition_code_mismatches": 0,
+  "max_display_class_share_difference_pp": 0.012497463304868006,
+  "display_crs": "EPSG:3857",
+  "display_bounds": [
+    [
+      -0.6992815094304348,
+      110.77601875578404
+    ],
+    [
+      1.0866021676709732,
+      113.4416278515495
+    ]
+  ],
+  "source_sha256": {
+    "Sintang_Boundary_V1.geojson": "362a733ab32a1ed8bfa74f7974ca653fdaf00e2dd729e6628618a3fc216ccdba",
+    "Sintang_TMF_Annual_1990_2025_V1.csv": "9f6fb671a81814905f338eb7d34614ca8d90f721aab8c06d6ea4ade1111d8c4d",
+    "Sintang_TMF_Display_90m_V1.tif": "8e6d3b188dc10afa1b63517247d9a25655e8669c6b4dde813baff2486213a0c9",
+    "Sintang_TMF_Transition_1990_2025_V1.csv": "ff6195ee7ad95dbbeabb3536c02cb5a507120db5cf7d235d9fae5e69fd1d4e64"
+  }
+}
