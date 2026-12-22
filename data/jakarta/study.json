@@ -1,0 +1,6 @@
+{
+  "layout": "urban-heat",
+  "layers": "data/jakarta/layers.json",
+  "analysis": "data/jakarta/analysis.json",
+  "geometry": "data/jakarta/source/Jakarta_04_Administrative_Boundaries.geojson"
+}

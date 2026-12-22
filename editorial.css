@@ -21,3 +21,27 @@
  .editorial-home #academic-research .research-pair p:not(.kicker){font-size:14px;line-height:1.7;margin:12px 0 3px}
 }
 @media(max-width:700px){.hero-copy{display:block}.hero-copy .hero-intro{margin:18px 0}.hero-copy .byline{margin-top:12px}.hero-atlas{grid-template-columns:1fr;gap:10px}.hero-atlas a{display:grid;grid-template-columns:42% 58%;align-items:center}.hero-atlas img{height:100%;max-height:125px;aspect-ratio:auto}.hero-atlas a div{height:100%;display:flex;flex-direction:column;justify-content:center;border:0}.hero-atlas strong{font-size:20px}.editorial-home .projects,.research-pair{grid-template-columns:1fr}.editorial-home .home-hero{padding:30px 0;gap:22px}.editorial-home nav{font-size:12px;gap:10px}.editorial-home .brand{font-size:10px}}
+
+/* The atlas now has four studies and a separate thematic collection. */
+.editorial-home .hero-copy h1{font-size:clamp(46px,5.9vw,92px);line-height:1.06;letter-spacing:-.047em}
+.editorial-home .hero-copy{grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);column-gap:6%}
+.editorial-home .hero-atlas{grid-template-columns:repeat(4,minmax(0,1fr))}
+.editorial-home .hero-atlas strong{font-size:clamp(17px,1.55vw,24px)}
+.editorial-home #research .section-title h2 em{color:#57705e;font-weight:400}
+.editorial-home .projects{grid-template-columns:repeat(2,minmax(0,1fr))}
+.editorial-home .atlas-planned{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:5%;align-items:center;padding:22px 0 4px;border-top:1px solid var(--line)}
+.editorial-home .atlas-planned h3{font-size:clamp(25px,3vw,39px);margin:5px 0}
+.editorial-home .atlas-planned>p{font-size:15px;color:var(--muted);line-height:1.7;margin:0}
+@media(max-width:1050px){
+ .editorial-home .hero-atlas{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .editorial-home .hero-copy h1{font-size:clamp(44px,6.1vw,66px)}
+ .editorial-home nav{gap:17px}
+}
+@media(max-width:700px){
+ .editorial-home .hero-copy h1{font-size:clamp(38px,9.4vw,63px);letter-spacing:-.04em}
+ .editorial-home .hero-atlas,.editorial-home .projects{grid-template-columns:1fr}
+ .editorial-home .hero-atlas strong{font-size:20px}
+ .editorial-home .atlas-planned{grid-template-columns:1fr;gap:10px;padding-top:22px}
+ .editorial-home header{padding:14px 5%}
+ .editorial-home nav{gap:10px 15px;font-size:12px}
+}

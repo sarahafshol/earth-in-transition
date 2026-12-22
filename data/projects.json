@@ -104,15 +104,31 @@
     "title": "The Urban Heat Crisis",
     "location": "Jakarta",
     "category": "Urban Climate",
-    "status": "Planned",
-    "description": "Examining surface temperature and vegetation patterns.",
+    "status": "Published",
+    "description": "Where surface heat overlaps limited vegetation and residential populations across Jakarta’s five mainland cities.",
     "methods": [
-      "Landsat",
+      "Landsat 8 surface temperature",
       "NDVI",
-      "LST"
+      "Paired seasonal composites",
+      "Percentile screening",
+      "WorldPop population overlay"
     ],
-    "cover": "",
-    "mapUrl": "",
-    "findings": []
+    "cover": "assets/jakarta/cover.webp",
+    "findings": [
+      "78.19 km² selected by overlapping high surface temperature and low NDVI.",
+      "An estimated 1.78 million residents (WorldPop 2025) live in the selected area.",
+      "The paired mean LST difference is small; spatial variation is more informative than a claim of warming."
+    ],
+    "question": "Where does surface heat gather, and which populated places also have limited vegetation?",
+    "coordinates": [
+      -6.2,
+      106.84
+    ],
+    "studyData": "data/jakarta/study.json",
+    "studyUrl": "study.html?id=jakarta-heat",
+    "limitations": "Relative daytime surface-temperature screening, not heat-health risk, air temperature, a warming trend, or a planting prescription.",
+    "sources": [
+      "USGS Landsat 8 Collection 2 Level 2; JRC Global Surface Water v1.4; FAO GAUL 2015; WorldPop R2025A v1 (2025)"
+    ]
   }
 ]

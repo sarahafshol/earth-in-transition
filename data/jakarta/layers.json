@@ -1,0 +1,345 @@
+[
+  {
+    "id": "lst-early",
+    "title": "Surface temperature · 2016–2018",
+    "overlay": "assets/jakarta/lst-early.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Median of annual May–October medians on the shared valid domain. Daytime land surface temperature, not air temperature. Values outside display range saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#364a73",
+        "#719dba",
+        "#eadca2",
+        "#e39557",
+        "#ba4338",
+        "#741f35"
+      ],
+      "min": "35 °C",
+      "max": "50 °C",
+      "label": "Land surface temperature"
+    }
+  },
+  {
+    "id": "lst-recent",
+    "title": "Surface temperature · 2024–2026",
+    "overlay": "assets/jakarta/lst-recent.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Median of annual May–October medians on the shared valid domain. Daytime land surface temperature, not air temperature. Values outside display range saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#364a73",
+        "#719dba",
+        "#eadca2",
+        "#e39557",
+        "#ba4338",
+        "#741f35"
+      ],
+      "min": "35 °C",
+      "max": "50 °C",
+      "label": "Land surface temperature"
+    }
+  },
+  {
+    "id": "ndvi-early",
+    "title": "Vegetation · 2016–2018",
+    "overlay": "assets/jakarta/ndvi-early.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "NDVI measures spectral greenness, not tree canopy fraction. Median of annual medians using the same valid observations as LST. Values outside display range saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#b89a70",
+        "#e2ca97",
+        "#bacd82",
+        "#719669",
+        "#245943"
+      ],
+      "min": "0.00",
+      "max": "0.70",
+      "label": "NDVI"
+    }
+  },
+  {
+    "id": "ndvi-recent",
+    "title": "Vegetation · 2024–2026",
+    "overlay": "assets/jakarta/ndvi-recent.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "NDVI measures spectral greenness, not tree canopy fraction. Median of annual medians using the same valid observations as LST. Values outside display range saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#b89a70",
+        "#e2ca97",
+        "#bacd82",
+        "#719669",
+        "#245943"
+      ],
+      "min": "0.00",
+      "max": "0.70",
+      "label": "NDVI"
+    }
+  },
+  {
+    "id": "lst-change",
+    "title": "Temperature difference",
+    "overlay": "assets/jakarta/lst-change.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Recent minus early temperature composites. Small changes are not evidence of a statistically significant trend. Values outside ±4 °C saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#235a8c",
+        "#7daac1",
+        "#f0eee6",
+        "#e9a176",
+        "#a43b32"
+      ],
+      "min": "−4 °C",
+      "max": "+4 °C",
+      "label": "Temperature difference"
+    }
+  },
+  {
+    "id": "ndvi-change",
+    "title": "Greenness difference",
+    "overlay": "assets/jakarta/ndvi-change.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Recent minus early NDVI composites; may reflect weather, vegetation or observation timing. Values outside ±0.30 saturate.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#a34b32",
+        "#dca780",
+        "#f0eee6",
+        "#a3c092",
+        "#2c684c"
+      ],
+      "min": "−0.30",
+      "max": "+0.30",
+      "label": "NDVI difference"
+    }
+  },
+  {
+    "id": "relative-heat",
+    "title": "Relative heat classes",
+    "overlay": "assets/jakarta/relative-heat.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Recent LST at or above P75 = 44.31 °C; upper class at or above P90 = 45.43 °C. These are relative classes, not medical heat-risk thresholds.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "Below recent P75",
+        "color": "#e5e7db"
+      },
+      {
+        "label": "At/above P75",
+        "color": "#e6a257"
+      },
+      {
+        "label": "At/above P90",
+        "color": "#a83e38"
+      },
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ]
+  },
+  {
+    "id": "persistent-heat",
+    "title": "Persistent relative heat",
+    "overlay": "assets/jakarta/persistent-heat.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "At/above each period’s own LST P75 in both periods. Persistence across two composites, not continuous heat duration.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "Not selected",
+        "color": "#e5e7db"
+      },
+      {
+        "label": "High heat in both periods",
+        "color": "#874a73"
+      },
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ]
+  },
+  {
+    "id": "greening-priority",
+    "title": "Potential greening priorities",
+    "overlay": "assets/jakarta/greening-priority.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Spatial overlap of recent LST ≥ P75 and NDVI ≤ P25 (0.213). Exploratory screening, not a site-level planting prescription.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "Not selected",
+        "color": "#e5e7db"
+      },
+      {
+        "label": "High heat + low greenness",
+        "color": "#ad493b"
+      },
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ]
+  },
+  {
+    "id": "observations",
+    "title": "Minimum valid observation days",
+    "overlay": "assets/jakarta/observations.webp",
+    "bounds": [
+      [
+        -6.376008444317359,
+        106.6829037928767
+      ],
+      [
+        -6.083604229430423,
+        106.97730892287522
+      ]
+    ],
+    "description": "Minimum of early and recent valid-day totals; both periods also require at least two valid annual composites.",
+    "source": "Landsat 8 Collection 2 Level 2 · FAO GAUL 2015",
+    "legend": [
+      {
+        "label": "No valid comparison data / historical water",
+        "color": "#d7d9d5"
+      }
+    ],
+    "gradient": {
+      "colors": [
+        "#e6c293",
+        "#b6c39a",
+        "#739276",
+        "#285744"
+      ],
+      "min": "3 days",
+      "max": "15+ days",
+      "label": "Common observation support"
+    }
+  }
+]

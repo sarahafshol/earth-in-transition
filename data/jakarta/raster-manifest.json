@@ -1,0 +1,39 @@
+{
+  "raster": "Jakarta_01_Thermal_Priority_120m.tif",
+  "sha256": "83f66501d3b0a1066b236d8d121e0fff67101860a19abeb11286847927ea1261",
+  "crs": "EPSG:32748",
+  "pixel_size_m": 120,
+  "width": 264,
+  "height": 262,
+  "band_names": [
+    "lst_early",
+    "ndvi_early",
+    "qa_k_early",
+    "days_early",
+    "years_early",
+    "lst_recent",
+    "ndvi_recent",
+    "qa_k_recent",
+    "days_recent",
+    "years_recent",
+    "delta_lst",
+    "delta_ndvi",
+    "valid_domain",
+    "high_heat",
+    "extreme_relative_heat",
+    "low_vegetation",
+    "persistent_heat",
+    "greening_priority"
+  ],
+  "valid_cells": 43429,
+  "no_data": -9999,
+  "outside_domain_nan_cells": 23821,
+  "visualization": "Web Mercator nearest-neighbor resampled RGB/alpha displays only. Original Earth Engine geometry-weighted sums and statistics are used for publication, not counts from display pixels or unweighted raster cells.",
+  "checks": [
+    "all 18 masks match",
+    "difference bands reconcile",
+    "five binary flags",
+    "greening intersection and class nesting",
+    "minimum 3 days and 2 valid years"
+  ]
+}
