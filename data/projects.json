@@ -1,5 +1,36 @@
 [
   {
+    "id": "gajahmungkur-water",
+    "title": "The Changing Waters",
+    "location": "Wonogiri, Central Java",
+    "category": "Surface Water",
+    "status": "Published",
+    "description": "Twenty-five years of mapped water at Gajah Mungkur, with monthly observation bounds and a closer look at the reservoir’s changing margins.",
+    "methods": [
+      "JRC Global Surface Water",
+      "HydroLAKES",
+      "Fixed common annual domain",
+      "Monthly observation bounds",
+      "Endpoint transitions"
+    ],
+    "cover": "assets/gajahmungkur/cover.webp",
+    "findings": [
+      "Mapped annual water decreased from 68.70 to 54.49 km² within the 69.13 km² common domain (−20.68%).",
+      "29 of 36 monthly records meet the 90% observation-coverage threshold.",
+      "The endpoint change does not establish storage loss or sedimentation."
+    ],
+    "question": "How have mapped water classes and observed monthly extent changed at Gajah Mungkur?",
+    "coordinates": [
+      -7.926,
+      110.911
+    ],
+    "studyUrl": "gajahmungkur.html",
+    "limitations": "Surface water classifications, not volume, sedimentation or an official reservoir assessment. Annual and monthly domains differ; coverage bounds are not statistical confidence intervals.",
+    "sources": [
+      "EC JRC/Google Global Surface Water; HydroLAKES; Natural Earth"
+    ]
+  },
+  {
     "id": "sintang-forest",
     "title": "The Forests We Keep",
     "location": "Sintang, West Kalimantan",

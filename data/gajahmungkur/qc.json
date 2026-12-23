@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "annual_records": 25,
+  "monthly_records": 36,
+  "adequate_months": 29,
+  "common_km2": 69.13009350199718,
+  "potential_km2": 75.18381875246996,
+  "common_coverage_pct": 91.94810086675213,
+  "annual_max_reconciliation_error": 1.4210854715202004e-14,
+  "monthly_max_reconciliation_error": 1.4210854715202004e-14,
+  "raster_potential_pixels": 83471,
+  "raster_common_pixels": 76750,
+  "raster_estimated_potential_km2": 75.18381881352428,
+  "raster_estimated_common_km2": 69.13009355866737,
+  "max_raster_csv_class_difference_km2": 4.385734087009041e-08,
+  "raster_dimensions": [
+    452,
+    684
+  ],
+  "raster_bands": [
+    "potential_domain",
+    "common_domain",
+    "valid_years",
+    "water_class_2000",
+    "water_class_2024",
+    "transition",
+    "annual_water_presence_pct"
+  ],
+  "source_crs": "EPSG:32749",
+  "source_geotransform": [
+    482820.0,
+    30.0,
+    0.0,
+    9134500.0,
+    0.0,
+    -30.0
+  ],
+  "display_crs": "EPSG:3857",
+  "source_sha256": {
+    "GajahMungkur_Annual_2000_2024.csv": "479c3c574e2b8a04267e4555c02768b94cf4c345ec2a71cdc2146453185ba630",
+    "GajahMungkur_Monthly_2022_2024.csv": "2bbd647fb2b8e585257bc457cc1b6f796bc0b81adb2b253c514830c35f2bd625",
+    "GajahMungkur_Reference_Boundary.geojson": "e30b79526288cae74c21bb460e49a812476074662f84bb9860bedfe496a96055",
+    "GajahMungkur_Water_Dynamics_30m.tif": "7a8beed55e1b390f19cf574c7ce28b18dead027e890268ffaf034011045121e7"
+  },
+  "note": "CSV analytical areas are authoritative. Raster cross-check areas estimated from UTM cell-centre areal scale. Explicit domain flags exclude zeros outside the domain; no claim of independent classification accuracy."
+}
