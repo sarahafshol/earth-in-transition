@@ -1,5 +1,36 @@
 [
   {
+    "id": "rawapening-lake",
+    "title": "A Lake in Transition",
+    "location": "Rawa Pening, Central Java",
+    "category": "Surface Water",
+    "status": "Published",
+    "description": "A matched-season comparison of open water, vegetation-like surfaces and mixed cover, with four sensitivity scenarios inside the Rawa Pening reference lake.",
+    "methods": [
+      "Sentinel-2 / Cloud Score+",
+      "Multi-year seasonal composites",
+      "NDVI & MNDWI",
+      "Transition matrix",
+      "Sensitivity analysis"
+    ],
+    "cover": "assets/rawapening/cover.webp",
+    "findings": [
+      "Mapped open water increased from 5.82 to 9.62 km² (+65.41%) on the fixed 12.58 km² domain.",
+      "Vegetation-like cover fell from 3.92 to 1.53 km²; 2.28 km² changed from vegetation-like to open water.",
+      "All four scenarios agree on the direction of change, without establishing species or causes."
+    ],
+    "question": "How has the mapped surface of Rawa Pening changed across matched seasonal periods?",
+    "coordinates": [
+      -7.28769,
+      110.43341
+    ],
+    "studyUrl": "rawapening.html",
+    "limitations": "Spectral screening inside a fixed HydroLAKES reference polygon, not a field-validated species inventory or evidence of lake recovery, storage change or causation.",
+    "sources": [
+      "Copernicus Sentinel-2 SR Harmonized; Google Cloud Score+; HydroLAKES; Xu (2006) MNDWI; Natural Earth"
+    ]
+  },
+  {
     "id": "gajahmungkur-water",
     "title": "The Changing Waters",
     "location": "Wonogiri, Central Java",

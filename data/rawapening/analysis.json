@@ -1,0 +1,449 @@
+{
+  "scenarios": [
+    {
+      "changed_km2": 6.13343680895712,
+      "changed_share_pct": 48.76630579524056,
+      "common_coverage_pct": 100.0,
+      "common_km2": 12.577202043374225,
+      "early_area_error_km2": 4.929390229335695e-14,
+      "early_valid_pct": 100.0,
+      "grid_km2": 12.577202043374225,
+      "max_column_error_km2": 3.552713678800501e-15,
+      "max_row_error_km2": 1.7763568394002505e-15,
+      "mixed_early_km2": 2.8370402760589113,
+      "mixed_recent_km2": 1.4273232920281367,
+      "recent_area_error_km2": 4.6407322429331543e-14,
+      "recent_valid_pct": 100.0,
+      "scenario": "Baseline",
+      "stable_km2": 6.443765234417054,
+      "transition_error_km2": 5.1514348342607263e-14,
+      "vegetation_change_km2": -2.3947437009563037,
+      "vegetation_early_km2": 3.9235985819753694,
+      "vegetation_early_share_pct": 31.196116341649724,
+      "vegetation_recent_km2": 1.5288548810190659,
+      "vegetation_recent_share_pct": 12.15576306834062,
+      "vegetation_to_water_km2": 2.2784829416402452,
+      "water_change_km2": 3.804460684987081,
+      "water_early_km2": 5.816563185339895,
+      "water_early_share_pct": 46.2468772091016,
+      "water_recent_km2": 9.621023870326976,
+      "water_recent_share_pct": 76.49574076291007,
+      "water_relative_change_pct": 65.40736451683134,
+      "water_to_vegetation_km2": 0.22009855552437238
+    },
+    {
+      "changed_km2": 6.13343680895712,
+      "changed_share_pct": 48.76630579524056,
+      "common_coverage_pct": 100.0,
+      "common_km2": 12.577202043374225,
+      "early_area_error_km2": 4.929390229335695e-14,
+      "early_valid_pct": 100.0,
+      "grid_km2": 12.577202043374225,
+      "max_column_error_km2": 3.552713678800501e-15,
+      "max_row_error_km2": 1.7763568394002505e-15,
+      "mixed_early_km2": 2.8370402760589113,
+      "mixed_recent_km2": 1.4273232920281367,
+      "recent_area_error_km2": 4.6407322429331543e-14,
+      "recent_valid_pct": 100.0,
+      "scenario": "Minimum 5 days",
+      "stable_km2": 6.443765234417054,
+      "transition_error_km2": 5.1514348342607263e-14,
+      "vegetation_change_km2": -2.3947437009563037,
+      "vegetation_early_km2": 3.9235985819753694,
+      "vegetation_early_share_pct": 31.196116341649724,
+      "vegetation_recent_km2": 1.5288548810190659,
+      "vegetation_recent_share_pct": 12.15576306834062,
+      "vegetation_to_water_km2": 2.2784829416402452,
+      "water_change_km2": 3.804460684987081,
+      "water_early_km2": 5.816563185339895,
+      "water_early_share_pct": 46.2468772091016,
+      "water_recent_km2": 9.621023870326976,
+      "water_recent_share_pct": 76.49574076291007,
+      "water_relative_change_pct": 65.40736451683134,
+      "water_to_vegetation_km2": 0.22009855552437238
+    },
+    {
+      "changed_km2": 4.625445507165712,
+      "changed_share_pct": 48.30223177103573,
+      "common_coverage_pct": 100.0,
+      "common_km2": 9.576049258120088,
+      "early_area_error_km2": 7.549516567451064e-15,
+      "early_valid_pct": 100.0,
+      "grid_km2": 9.576049258120088,
+      "max_column_error_km2": 1.4210854715202004e-14,
+      "max_row_error_km2": 5.329070518200751e-15,
+      "mixed_early_km2": 2.3340139998142457,
+      "mixed_recent_km2": 0.7870836857159619,
+      "recent_area_error_km2": 2.1094237467877974e-15,
+      "recent_valid_pct": 100.0,
+      "scenario": "Interior core 100 m",
+      "stable_km2": 4.950603750954364,
+      "transition_error_km2": 1.2434497875801753e-14,
+      "vegetation_change_km2": -2.018427003441064,
+      "vegetation_early_km2": 2.439112161246914,
+      "vegetation_early_share_pct": 25.47096506608557,
+      "vegetation_recent_km2": 0.42068515780585053,
+      "vegetation_recent_share_pct": 4.39309726241359,
+      "vegetation_to_water_km2": 1.8258878656828488,
+      "water_change_km2": 3.565357317539357,
+      "water_early_km2": 4.802923097058921,
+      "water_early_share_pct": 50.15558052801622,
+      "water_recent_km2": 8.368280414598278,
+      "water_recent_share_pct": 87.38760828221855,
+      "water_relative_change_pct": 74.2330711004432,
+      "water_to_vegetation_km2": 0.04730530164384866
+    },
+    {
+      "changed_km2": 6.61874430745751,
+      "changed_share_pct": 52.624934263056694,
+      "common_coverage_pct": 100.0,
+      "common_km2": 12.577202043374225,
+      "early_area_error_km2": 5.0182080713057076e-14,
+      "early_valid_pct": 100.0,
+      "grid_km2": 12.577202043374225,
+      "max_column_error_km2": 4.440892098500626e-16,
+      "max_row_error_km2": 1.7763568394002505e-15,
+      "mixed_early_km2": 3.816815466086228,
+      "mixed_recent_km2": 1.8116043096833967,
+      "recent_area_error_km2": 4.729550084903167e-14,
+      "recent_valid_pct": 100.0,
+      "scenario": "Strict spectral thresholds",
+      "stable_km2": 5.9584577359166655,
+      "transition_error_km2": 4.973799150320701e-14,
+      "vegetation_change_km2": -2.233125858058054,
+      "vegetation_early_km2": 3.582117818318327,
+      "vegetation_early_share_pct": 28.481038993926447,
+      "vegetation_recent_km2": 1.3489919602602731,
+      "vegetation_recent_share_pct": 10.725692054624608,
+      "vegetation_to_water_km2": 1.9662148321088515,
+      "water_change_km2": 4.238337014460888,
+      "water_early_km2": 5.17826875896962,
+      "water_early_share_pct": 41.17186589761094,
+      "water_recent_km2": 9.416605773430508,
+      "water_recent_share_pct": 74.87043414708643,
+      "water_relative_change_pct": 81.84853300863124,
+      "water_to_vegetation_km2": 0.13998890115694582
+    }
+  ],
+  "transitions": [
+    {
+      "area_km2": 5.031462057140039,
+      "code": 11,
+      "from_class": "Open water",
+      "share_pct": 40.00462137594947,
+      "to_class": "Open water"
+    },
+    {
+      "area_km2": 0.22009855552437238,
+      "code": 12,
+      "from_class": "Open water",
+      "share_pct": 1.7499802799170434,
+      "to_class": "Vegetation-like cover"
+    },
+    {
+      "area_km2": 0.5650025726754823,
+      "code": 13,
+      "from_class": "Open water",
+      "share_pct": 4.492275553235072,
+      "to_class": "Mixed or uncertain"
+    },
+    {
+      "area_km2": 2.2784829416402452,
+      "code": 21,
+      "from_class": "Vegetation-like cover",
+      "share_pct": 18.1159763020629,
+      "to_class": "Open water"
+    },
+    {
+      "area_km2": 1.097549049129742,
+      "code": 22,
+      "from_class": "Vegetation-like cover",
+      "share_pct": 8.726496126441255,
+      "to_class": "Vegetation-like cover"
+    },
+    {
+      "area_km2": 0.5475665912053812,
+      "code": 23,
+      "from_class": "Vegetation-like cover",
+      "share_pct": 4.353643913145562,
+      "to_class": "Mixed or uncertain"
+    },
+    {
+      "area_km2": 2.311078871546688,
+      "code": 31,
+      "from_class": "Mixed or uncertain",
+      "share_pct": 18.375143084897676,
+      "to_class": "Open water"
+    },
+    {
+      "area_km2": 0.2112072763649528,
+      "code": 32,
+      "from_class": "Mixed or uncertain",
+      "share_pct": 1.6792866619823328,
+      "to_class": "Vegetation-like cover"
+    },
+    {
+      "area_km2": 0.31475412814727266,
+      "code": 33,
+      "from_class": "Mixed or uncertain",
+      "share_pct": 2.5025767023682963,
+      "to_class": "Mixed or uncertain"
+    }
+  ],
+  "annual": [
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2019
+    },
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2020
+    },
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2021
+    },
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2024
+    },
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2025
+    },
+    {
+      "valid_3_days_pct": 100.0,
+      "valid_5_days_pct": 100.0,
+      "year": 2026
+    }
+  ],
+  "layers": [
+    {
+      "id": "early",
+      "title": "Surface classes \u00b7 2019\u20132021",
+      "image": "assets/rawapening/early.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": [
+        {
+          "label": "Open water",
+          "color": "#276C95"
+        },
+        {
+          "label": "Vegetation-like cover",
+          "color": "#588044"
+        },
+        {
+          "label": "Mixed / uncertain",
+          "color": "#C5AE87"
+        }
+      ]
+    },
+    {
+      "id": "recent",
+      "title": "Surface classes \u00b7 2024\u20132026",
+      "image": "assets/rawapening/recent.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": [
+        {
+          "label": "Open water",
+          "color": "#276C95"
+        },
+        {
+          "label": "Vegetation-like cover",
+          "color": "#588044"
+        },
+        {
+          "label": "Mixed / uncertain",
+          "color": "#C5AE87"
+        }
+      ]
+    },
+    {
+      "id": "water-change",
+      "title": "Open-water transitions",
+      "image": "assets/rawapening/water-change.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": [
+        {
+          "label": "Open water at both periods",
+          "color": "#276C95"
+        },
+        {
+          "label": "Vegetation-like \u2192 open water",
+          "color": "#087F77"
+        },
+        {
+          "label": "Mixed / uncertain \u2192 open water",
+          "color": "#75B5C7"
+        },
+        {
+          "label": "Open water \u2192 other surface",
+          "color": "#BF733C"
+        },
+        {
+          "label": "Neither period open water",
+          "color": "#D9D8CC"
+        }
+      ]
+    },
+    {
+      "id": "ndvi-change",
+      "title": "NDVI difference",
+      "image": "assets/rawapening/ndvi-change.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": [
+        {
+          "label": "\u0394NDVI < \u22120.15",
+          "color": "#A74E41"
+        },
+        {
+          "label": "\u22120.15 to < \u22120.05",
+          "color": "#D18F68"
+        },
+        {
+          "label": "\u22120.05 to < 0.05",
+          "color": "#E7E3D4"
+        },
+        {
+          "label": "0.05 to < 0.15",
+          "color": "#A2C39A"
+        },
+        {
+          "label": "\u2265 0.15",
+          "color": "#376E50"
+        }
+      ]
+    },
+    {
+      "id": "rgb-early",
+      "title": "Sentinel-2 RGB \u00b7 2019\u20132021",
+      "image": "assets/rawapening/rgb-early.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": []
+    },
+    {
+      "id": "rgb-recent",
+      "title": "Sentinel-2 RGB \u00b7 2024\u20132026",
+      "image": "assets/rawapening/rgb-recent.webp",
+      "bounds": [
+        [
+          -7.31185556344037,
+          110.41220156404589
+        ],
+        [
+          -7.262956231932775,
+          110.4516759791142
+        ]
+      ],
+      "legend": []
+    }
+  ],
+  "qc": {
+    "status": "PASS",
+    "lake_id": 16073,
+    "common_km2": 12.577202043374225,
+    "common_coverage_pct": 100.0,
+    "raster_dims": [
+      218,
+      270
+    ],
+    "crs": "EPSG:32749",
+    "geotransform": [
+      435120.0,
+      20.0,
+      0.0,
+      9197140.0,
+      0.0,
+      -20.0
+    ],
+    "raster_bands": [
+      "class_early",
+      "class_recent",
+      "transition",
+      "ndvi_early",
+      "mndwi_early",
+      "red_early",
+      "green_early",
+      "blue_early",
+      "ndvi_recent",
+      "mndwi_recent",
+      "red_recent",
+      "green_recent",
+      "blue_recent",
+      "delta_ndvi",
+      "delta_mndwi",
+      "early_valid_years",
+      "recent_valid_years",
+      "common_3",
+      "common_5",
+      "strict_transition"
+    ],
+    "transition_records": 9,
+    "annual_records": 6,
+    "valid_common_pixels": 32324,
+    "nan_cells_outside_common": 532,
+    "raster_approx_area_km2": 12.577749850067914,
+    "max_raster_csv_area_difference_km2": 0.0005478066936888126,
+    "max_csv_closure_error_km2": 5.1514348342607263e-14,
+    "threshold_recheck_disagreements": 0,
+    "fractional_area_method": "32x subpixel rasterization of HydroLAKES boundary with geodesic cell-centre area correction; CSV areas authoritative.",
+    "source_sha256": {
+      "RawaPening_Analysis_20m.tif": "61d932298b27d3a540824857d9b8bbb2fc28b8071265811e8d6a1a86ab22a83e",
+      "RawaPening_Annual_Coverage.csv": "16ea12114d06ca6b761f2a0a678ee37c4b1101f05be13475ea949680044719dd",
+      "RawaPening_Reference_Boundary.geojson": "0373bbc512450e25287ef4da3c4019fdf28ef9eb734d85dd2f7fa8f7fda57aa8",
+      "RawaPening_Surface_Statistics.csv": "ba2b18e2bf6619e2821c43984ba8c5c313621f58e36bc799ceab2c1929ebbb11",
+      "RawaPening_Transition_Matrix.csv": "a54b2287b5527a6c349ad856764e7c4e29392f45a155dc4fbafada6edaef61da"
+    },
+    "note": "QC is coverage and internal reconciliation, not independent classification accuracy. Both nodata and NaN outside common domain are excluded."
+  }
+}

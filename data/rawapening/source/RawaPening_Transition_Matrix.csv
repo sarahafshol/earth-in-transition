@@ -1,0 +1,10 @@
+system:index,area_km2,code,from_class,share_pct,to_class,.geo
+0,5.031462057140039,11,Open water,40.00462137594947,Open water,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.22009855552437238,12,Open water,1.7499802799170434,Vegetation-like cover,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.5650025726754823,13,Open water,4.492275553235072,Mixed or uncertain,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,2.2784829416402452,21,Vegetation-like cover,18.1159763020629,Open water,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,1.097549049129742,22,Vegetation-like cover,8.726496126441255,Vegetation-like cover,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.5475665912053812,23,Vegetation-like cover,4.353643913145562,Mixed or uncertain,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,2.311078871546688,31,Mixed or uncertain,18.375143084897676,Open water,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.2112072763649528,32,Mixed or uncertain,1.6792866619823328,Vegetation-like cover,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.31475412814727266,33,Mixed or uncertain,2.5025767023682963,Mixed or uncertain,"{""type"":""MultiPoint"",""coordinates"":[]}"

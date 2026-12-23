@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "lake_id": 16073,
+  "common_km2": 12.577202043374225,
+  "common_coverage_pct": 100.0,
+  "raster_dims": [
+    218,
+    270
+  ],
+  "crs": "EPSG:32749",
+  "geotransform": [
+    435120.0,
+    20.0,
+    0.0,
+    9197140.0,
+    0.0,
+    -20.0
+  ],
+  "raster_bands": [
+    "class_early",
+    "class_recent",
+    "transition",
+    "ndvi_early",
+    "mndwi_early",
+    "red_early",
+    "green_early",
+    "blue_early",
+    "ndvi_recent",
+    "mndwi_recent",
+    "red_recent",
+    "green_recent",
+    "blue_recent",
+    "delta_ndvi",
+    "delta_mndwi",
+    "early_valid_years",
+    "recent_valid_years",
+    "common_3",
+    "common_5",
+    "strict_transition"
+  ],
+  "transition_records": 9,
+  "annual_records": 6,
+  "valid_common_pixels": 32324,
+  "nan_cells_outside_common": 532,
+  "raster_approx_area_km2": 12.577749850067914,
+  "max_raster_csv_area_difference_km2": 0.0005478066936888126,
+  "max_csv_closure_error_km2": 5.1514348342607263e-14,
+  "threshold_recheck_disagreements": 0,
+  "fractional_area_method": "32x subpixel rasterization of HydroLAKES boundary with geodesic cell-centre area correction; CSV areas authoritative.",
+  "source_sha256": {
+    "RawaPening_Analysis_20m.tif": "61d932298b27d3a540824857d9b8bbb2fc28b8071265811e8d6a1a86ab22a83e",
+    "RawaPening_Annual_Coverage.csv": "16ea12114d06ca6b761f2a0a678ee37c4b1101f05be13475ea949680044719dd",
+    "RawaPening_Reference_Boundary.geojson": "0373bbc512450e25287ef4da3c4019fdf28ef9eb734d85dd2f7fa8f7fda57aa8",
+    "RawaPening_Surface_Statistics.csv": "ba2b18e2bf6619e2821c43984ba8c5c313621f58e36bc799ceab2c1929ebbb11",
+    "RawaPening_Transition_Matrix.csv": "a54b2287b5527a6c349ad856764e7c4e29392f45a155dc4fbafada6edaef61da"
+  },
+  "note": "QC is coverage and internal reconciliation, not independent classification accuracy. Both nodata and NaN outside common domain are excluded."
+}
