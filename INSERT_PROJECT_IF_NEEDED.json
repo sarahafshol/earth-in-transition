@@ -1,0 +1,32 @@
+{
+  "id": "karanganyar-terrain",
+  "title": "Reading the Terrain",
+  "location": "Karanganyar, Central Java",
+  "category": "Terrain Analysis",
+  "status": "Published",
+  "description": "From the western lowlands to the slopes of Mount Lawu, explore surface elevation, slope and terrain orientation on a 30 m grid with an interactive map and elevation profile.",
+  "methods": [
+    "Copernicus DEM GLO-30",
+    "Horn slope and aspect",
+    "Hillshade",
+    "100 m contours",
+    "Elevation profile",
+    "Interactive WebGIS"
+  ],
+  "cover": "assets/karanganyar/cover.webp",
+  "findings": [
+    "Surface elevation ranges from approximately 80 to 3,250 m across the 803.14 km² analysis domain.",
+    "79.23% of the mapped area has slopes below 15°; 4.68% has slopes of at least 30°.",
+    "The 29.46 km west–east profile spans approximately 139 to 3,006 m in elevation."
+  ],
+  "question": "How does the terrain change from Karanganyar’s western lowlands towards Mount Lawu, and how can these contrasts be explored through a common analytical grid?",
+  "coordinates": [
+    -7.61446,
+    111.01927
+  ],
+  "studyUrl": "terrain.html",
+  "limitations": "Digital surface model, not a bare-earth terrain survey. Slope intervals are exploratory and not official hazard or land-suitability classes. No field validation.",
+  "sources": [
+    "Copernicus DEM GLO-30 Public (2021 release); geoBoundaries gbOpen IDN ADM2 (2020), CC BY 3.0 IGO. Full attribution and licence information on the linked study."
+  ]
+}

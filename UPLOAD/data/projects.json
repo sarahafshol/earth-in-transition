@@ -1,0 +1,259 @@
+[
+  {
+    "id": "karanganyar-terrain",
+    "title": "Reading the Terrain",
+    "location": "Karanganyar, Central Java",
+    "category": "Terrain Analysis",
+    "status": "Published",
+    "description": "From the western lowlands to the slopes of Mount Lawu, explore surface elevation, slope and terrain orientation on a 30 m grid with an interactive map and elevation profile.",
+    "methods": [
+      "Copernicus DEM GLO-30",
+      "Horn slope and aspect",
+      "Hillshade",
+      "100 m contours",
+      "Elevation profile",
+      "Interactive WebGIS"
+    ],
+    "cover": "assets/karanganyar/cover.webp",
+    "findings": [
+      "Surface elevation ranges from approximately 80 to 3,250 m across the 803.14 km² analysis domain.",
+      "79.23% of the mapped area has slopes below 15°; 4.68% has slopes of at least 30°.",
+      "The 29.46 km west–east profile spans approximately 139 to 3,006 m in elevation."
+    ],
+    "question": "How does the terrain change from Karanganyar’s western lowlands towards Mount Lawu, and how can these contrasts be explored through a common analytical grid?",
+    "coordinates": [
+      -7.61446,
+      111.01927
+    ],
+    "studyUrl": "terrain.html",
+    "limitations": "Digital surface model, not a bare-earth terrain survey. Slope intervals are exploratory and not official hazard or land-suitability classes. No field validation.",
+    "sources": [
+      "Copernicus DEM GLO-30 Public (2021 release); geoBoundaries gbOpen IDN ADM2 (2020), CC BY 3.0 IGO. Full attribution and licence information on the linked study."
+    ]
+  },
+  {
+    "id": "rawapening-lake",
+    "title": "A Lake in Transition",
+    "location": "Rawa Pening, Central Java",
+    "category": "Surface Water",
+    "status": "Published",
+    "description": "A matched-season comparison of open water, vegetation-like surfaces and mixed cover, with four sensitivity scenarios inside the Rawa Pening reference lake.",
+    "methods": [
+      "Sentinel-2 / Cloud Score+",
+      "Multi-year seasonal composites",
+      "NDVI & MNDWI",
+      "Transition matrix",
+      "Sensitivity analysis"
+    ],
+    "cover": "assets/rawapening/cover.webp",
+    "findings": [
+      "Mapped open water increased from 5.82 to 9.62 km² (+65.41%) on the fixed 12.58 km² domain.",
+      "Vegetation-like cover fell from 3.92 to 1.53 km²; 2.28 km² changed from vegetation-like to open water.",
+      "All four scenarios agree on the direction of change, without establishing species or causes."
+    ],
+    "question": "How has the mapped surface of Rawa Pening changed across matched seasonal periods?",
+    "coordinates": [
+      -7.28769,
+      110.43341
+    ],
+    "studyUrl": "rawapening.html",
+    "limitations": "Spectral screening inside a fixed HydroLAKES reference polygon, not a field-validated species inventory or evidence of lake recovery, storage change or causation.",
+    "sources": [
+      "Copernicus Sentinel-2 SR Harmonized; Google Cloud Score+; HydroLAKES; Xu (2006) MNDWI; Natural Earth"
+    ]
+  },
+  {
+    "id": "gajahmungkur-water",
+    "title": "The Changing Waters",
+    "location": "Wonogiri, Central Java",
+    "category": "Surface Water",
+    "status": "Published",
+    "description": "Twenty-five years of mapped water at Gajah Mungkur, with monthly observation bounds and a closer look at the reservoir’s changing margins.",
+    "methods": [
+      "JRC Global Surface Water",
+      "HydroLAKES",
+      "Fixed common annual domain",
+      "Monthly observation bounds",
+      "Endpoint transitions"
+    ],
+    "cover": "assets/gajahmungkur/cover.webp",
+    "findings": [
+      "Mapped annual water decreased from 68.70 to 54.49 km² within the 69.13 km² common domain (−20.68%).",
+      "29 of 36 monthly records meet the 90% observation-coverage threshold.",
+      "The endpoint change does not establish storage loss or sedimentation."
+    ],
+    "question": "How have mapped water classes and observed monthly extent changed at Gajah Mungkur?",
+    "coordinates": [
+      -7.926,
+      110.911
+    ],
+    "studyUrl": "gajahmungkur.html",
+    "limitations": "Surface water classifications, not volume, sedimentation or an official reservoir assessment. Annual and monthly domains differ; coverage bounds are not statistical confidence intervals.",
+    "sources": [
+      "EC JRC/Google Global Surface Water; HydroLAKES; Natural Earth"
+    ]
+  },
+  {
+    "id": "sintang-forest",
+    "title": "The Forests We Keep",
+    "location": "Sintang, West Kalimantan",
+    "category": "Forest Ecology",
+    "status": "Published",
+    "description": "Thirty-five years of tropical moist forest change, from undisturbed forest to degradation, deforestation and regrowth.",
+    "methods": [
+      "JRC Tropical Moist Forest v2025",
+      "Annual area statistics",
+      "Common classified domain",
+      "Endpoint transition matrix",
+      "Categorical web cartography"
+    ],
+    "cover": "assets/sintang/cover.webp",
+    "findings": [
+      "Undisturbed forest-class area fell 43.79% from 1990 to 2025.",
+      "Combined mapped forest occupied 78.66% of the common class-coded domain in 2025, down from 91.42%.",
+      "41.53% of the domain had different endpoint classes."
+    ],
+    "question": "How has the condition of Sintang’s tropical moist forest changed over 35 years?",
+    "coordinates": [
+      0.22,
+      112.13
+    ],
+    "studyUrl": "sintang.html",
+    "limitations": "Source-class analysis, not independent ground validation or evidence of causes; common class-code coverage is not observation quality. Class 6 includes other cover and no data.",
+    "sources": [
+      "EC JRC Tropical Moist Forest v2025; geoBoundaries v6"
+    ]
+  },
+  {
+    "id": "bekasi-flood",
+    "title": "Living with Floods",
+    "location": "Bekasi, West Java",
+    "category": "Disaster Risk",
+    "status": "Published",
+    "description": "A satellite-based analysis of potential inundation, flood susceptibility and robust spatial priorities across Bekasi.",
+    "methods": [
+      "Sentinel-1 SAR change detection",
+      "Weighted multi-criteria GIS",
+      "Sensitivity analysis",
+      "ROC evaluation",
+      "Spatial exposure overlay"
+    ],
+    "cover": "assets/bekasi/cover.webp",
+    "mapUrl": "",
+    "findings": [
+      "33.07 km² of potential residual inundation detected on the 10 m SAR analysis grid (not peak flood extent).",
+      "27.57% reduction in selected observed area (274.59 km²) on a common evaluation domain.",
+      "90.63% of the baseline-captured potential inundation is retained.",
+      "ROC AUC ≈ 0.686 against the SAR-derived proxy, not independent flood ground truth."
+    ],
+    "question": "Can a robust susceptibility core retain most of the detected inundation while narrowing the area selected for further investigation?",
+    "studyUrl": "study.html?id=bekasi-flood",
+    "coordinates": [
+      -6.2,
+      107.09
+    ],
+    "limitations": "Exploratory model; not a flood prediction or operational hazard map. March 12 SAR imagery is eight days after the reported event; small flooded areas, urban flooding and vegetation may be missed. Uncalibrated WorldPop estimates are presented only as a spatial proxy, not an affected-person count.",
+    "sources": [
+      "Copernicus Sentinel-1; NASA SRTM; MERIT Hydro; CHIRPS; Dynamic World 2024; WorldPop 2020; FAO GAUL 2015; BNPB; BPS."
+    ],
+    "studyData": "data/bekasi/study.json"
+  },
+  {
+    "id": "yogyakarta-landcover",
+    "title": "A Changing Landscape",
+    "location": "Daerah Istimewa Yogyakarta",
+    "category": "Land Cover",
+    "status": "Published",
+    "description": "Eight years of mapped land-cover transitions, urban expansion and classification uncertainty across five districts.",
+    "methods": [
+      "Dynamic World / Sentinel-2",
+      "10 m seasonal probability composites",
+      "Transition matrix",
+      "Confidence sensitivity",
+      "Administrative zonal statistics"
+    ],
+    "cover": "assets/yogyakarta/cover.webp",
+    "mapUrl": "",
+    "findings": [
+      "Sleman leads net mapped built-up gain in both baseline and ≥0.40 scenarios.",
+      "Sleman and Bantul account for 88.10% of baseline crops-to-built-up transitions.",
+      "Mapped class-change area is highly sensitive to probability thresholds."
+    ],
+    "heroMap": "assets/yogyakarta/land-2025.webp",
+    "question": "How does the interpretation of mapped land-cover change respond to classification confidence?",
+    "limitations": "Exploratory classification; domain covers 82.78% of raster AOI. No independent accuracy validation.",
+    "sources": [
+      "Dynamic World V1 (Google / WRI / National Geographic Society); Copernicus Sentinel-2; FAO GAUL 2015"
+    ],
+    "coordinates": [
+      -7.8,
+      110.37
+    ],
+    "studyData": "data/yogyakarta/study.json",
+    "studyUrl": "study.html?id=yogyakarta-landcover"
+  },
+  {
+    "id": "garut-watershed",
+    "title": "Rethinking the Watershed",
+    "location": "Upper Cimanuk, West Java",
+    "category": "Watershed Management",
+    "status": "Published",
+    "description": "Exploring vegetation, rainfall and spatial priorities for watershed management under uncertainty.",
+    "methods": [
+      "HydroBASINS & MERIT Hydro",
+      "MapBiomas Indonesia",
+      "Landsat 8 & CHIRPS",
+      "Spatial MCDA",
+      "Scenario sensitivity"
+    ],
+    "cover": "assets/garut/cover.webp",
+    "findings": [
+      "52.04 km² selected by at least three of four core scenarios.",
+      "17.17 km² selected in all four scenarios.",
+      "Mapped forest area increased while seasonal vegetation signals weakened amid very different rainfall conditions."
+    ],
+    "question": "Where do management priorities remain consistent across different decision assumptions?",
+    "coordinates": [
+      -7.19,
+      107.96
+    ],
+    "studyData": "data/garut/study.json",
+    "studyUrl": "study.html?id=garut-watershed",
+    "limitations": "Exploratory relative screening, not a validated risk or restoration prescription.",
+    "sources": [
+      "HydroBASINS; NASA SRTM; MERIT Hydro; MapBiomas Indonesia Collection 4; Landsat 8 Collection 2; CHIRPS"
+    ]
+  },
+  {
+    "id": "jakarta-heat",
+    "title": "The Urban Heat Crisis",
+    "location": "Jakarta",
+    "category": "Urban Climate",
+    "status": "Published",
+    "description": "Where surface heat overlaps limited vegetation and residential populations across Jakarta’s five mainland cities.",
+    "methods": [
+      "Landsat 8 surface temperature",
+      "NDVI",
+      "Paired seasonal composites",
+      "Percentile screening",
+      "WorldPop population overlay"
+    ],
+    "cover": "assets/jakarta/cover.webp",
+    "findings": [
+      "78.19 km² selected by overlapping high surface temperature and low NDVI.",
+      "An estimated 1.78 million residents (WorldPop 2025) live in the selected area.",
+      "The paired mean LST difference is small; spatial variation is more informative than a claim of warming."
+    ],
+    "question": "Where does surface heat gather, and which populated places also have limited vegetation?",
+    "coordinates": [
+      -6.2,
+      106.84
+    ],
+    "studyData": "data/jakarta/study.json",
+    "studyUrl": "study.html?id=jakarta-heat",
+    "limitations": "Relative daytime surface-temperature screening, not heat-health risk, air temperature, a warming trend, or a planting prescription.",
+    "sources": [
+      "USGS Landsat 8 Collection 2 Level 2; JRC Global Surface Water v1.4; FAO GAUL 2015; WorldPop R2025A v1 (2025)"
+    ]
+  }
+]
